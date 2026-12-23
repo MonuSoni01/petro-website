@@ -1,0 +1,23 @@
+/* ANIMATION FOR THE WHOLE SITE (works with /js/motion.js)
+   Things come in while you scroll down and go back when you scroll up.
+   js/motion.js puts data-in on them by itself. By hand: data-in, data-in="left", "right" or "pop".
+   No JavaScript, "reduced motion" or printing: everything is simply visible. */
+.has-in [data-in] { opacity:0; translate:0 38px; transition:opacity .65s ease, translate .8s cubic-bezier(.2,.75,.25,1), scale .8s cubic-bezier(.2,.75,.25,1), transform .3s, box-shadow .3s, border-color .25s, background-color .25s, color .25s; }
+.has-in [data-in=left] { translate:-60px 0; } .has-in [data-in=right] { translate:60px 0; } .has-in [data-in=pop] { translate:none; scale:.88; }
+.has-in [data-in].is-in { opacity:1; translate:none; scale:none; transition-delay:calc(var(--n,0) * 80ms), calc(var(--n,0) * 80ms), calc(var(--n,0) * 80ms), 0s; }
+.has-in .in-clip { overflow-x:clip; }
+.has-in .ph-prod[data-in] { animation:none; }
+
+/* Glass shine on product photos: once when the photo comes in, and on hover */
+.ph-prod__pic, .rg-pics a, .pc-tiles button, .pd-stage, .cg-in a, .product-card, .bl-pic { position:relative; overflow:hidden; }
+.cg-in a { display:block; border-radius:14px; }
+.ph-prod__pic::after, .rg-pics a::after, .pc-tiles button::after, .pd-stage::after, .cg-in a::after, .product-card::after, .bl-pic::after { content:""; position:absolute; z-index:1; top:-10%; bottom:-10%; left:0; width:46%; pointer-events:none; background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.18) 30%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.18) 70%,rgba(255,255,255,0)); transform:translateX(-160%) skewX(-18deg); }
+@keyframes glassIn { to { transform:translateX(330%) skewX(-18deg); } } @keyframes glassOver { to { transform:translateX(330%) skewX(-18deg); } } @keyframes glassLoop { 0%,72% { transform:translateX(-160%) skewX(-18deg); } 100% { transform:translateX(330%) skewX(-18deg); } }
+@media (prefers-reduced-motion:no-preference) {
+  .is-in > .ph-prod__pic::after, .is-in .ph-prod__pic::after, .rg-pics a::after, .is-in .rg-pics a::after, .pc-tiles button::after, .cg-in a::after, .is-in .product-card::after, .is-in .bl-pic::after { animation:glassIn 1.25s ease calc(.5s + var(--n,0) * .12s); }
+  .rg-pics a:nth-child(2)::after { animation-delay:.8s; } .rg-pics a:nth-child(3)::after { animation-delay:1.1s; }
+  .pd-stage::after, .pd-row .ph-prod__pic::after { animation:glassLoop 6s ease-in-out infinite; } .pd-row .ph-prod:nth-child(even) .ph-prod__pic::after { animation-delay:.5s; }
+  .ph-prod:hover .ph-prod__pic::after, .rg-pics a:hover::after, .pc-tiles button:hover::after, .cg-in a:hover::after, .product-card:hover::after, .bl-card:hover .bl-pic::after { animation:glassOver .95s ease; }
+}
+a[href^="mailto:"] { text-transform:none !important; }   /* e-mail addresses always in small letters */
+@media print { .has-in [data-in] { opacity:1 !important; translate:none !important; scale:none !important; } }

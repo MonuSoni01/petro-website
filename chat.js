@@ -234,9 +234,6 @@ function convertLinksToButtons(text) {
         } else if (cleanUrl.includes("find-a-distributor")) {
             btnText = "Find Dealer";
             icon = "fas fa-location-dot";
-        } else if (cleanUrl.includes("onlinepetro.com")) {
-            btnText = "Open Petro Store";
-            icon = "fas fa-cart-shopping";
         } else if (cleanUrl.includes("petroindustech.com")) {
             btnText = "Open Petro Website";
             icon = "fas fa-globe";

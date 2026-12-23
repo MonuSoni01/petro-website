@@ -7,7 +7,12 @@
     "state": "Rajasthan",
     "city": "Sikar",
     "area": "Sikar\nChuru",
-    "url": "hardware-bathroom-accessories-distributor-sikar.html"
+    "url": "hardware-bathroom-accessories-distributor-sikar.html",
+    "pincode": "332001",
+    "districts": [
+      "Sikar",
+      "Churu"
+    ]
   },
   {
     "name": "S.K. Enterprises",
@@ -17,7 +22,11 @@
     "state": "Rajasthan",
     "city": "Jaipur",
     "area": "Jaipur",
-    "url": ""
+    "url": "",
+    "pincode": "302001",
+    "districts": [
+      "Jaipur"
+    ]
   },
   {
     "name": "Kamal Sanitation",
@@ -27,7 +36,13 @@
     "state": "Rajasthan",
     "city": "Kota",
     "area": "Kota\nJhalawar\nBundi",
-    "url": ""
+    "url": "",
+    "pincode": "324001",
+    "districts": [
+      "Kota",
+      "Jhalawar",
+      "Bundi"
+    ]
   },
   {
     "name": "Vaishnavi Hardware",
@@ -37,7 +52,11 @@
     "state": "Odisha",
     "city": "Berhampur",
     "area": "Distt. Ganjam",
-    "url": ""
+    "url": "",
+    "pincode": "760001",
+    "districts": [
+      "Ganjam"
+    ]
   },
   {
     "name": "Vardhman Traders",
@@ -47,7 +66,14 @@
     "state": "Rajasthan",
     "city": "Udaipur",
     "area": "Udaipur\nSalumbar\nRajsamand\nDungarpur\nChittorgarh",
-    "url": ""
+    "url": "",
+    "pincode": "313001",
+    "districts": [
+      "Udaipur",
+      "Rajsamand",
+      "Dungarpur",
+      "Chittorgarh"
+    ]
   },
   {
     "name": "Santosh Kumar Sudershan Kumar",
@@ -57,7 +83,15 @@
     "state": "Punjab",
     "city": "Jalandhar",
     "area": "Kapurthala\nNawanshahr\nPathankot\nGurdaspur\nJalandhar",
-    "url": ""
+    "url": "",
+    "pincode": "144001",
+    "districts": [
+      "Jalandhar",
+      "Kapurthala",
+      "Nawanshahr (SBS Nagar)",
+      "Pathankot",
+      "Gurdaspur"
+    ]
   },
   {
     "name": "Amit Hardware",
@@ -67,7 +101,14 @@
     "state": "West Bengal",
     "city": "Asansol",
     "area": "Asansol\nDurgapur\nBardhman\nBankura\nPurulia",
-    "url": ""
+    "url": "",
+    "pincode": "713301",
+    "districts": [
+      "Paschim Bardhaman",
+      "Purba Bardhaman",
+      "Bankura",
+      "Purulia"
+    ]
   },
   {
     "name": "Shree Ram Traders",
@@ -77,7 +118,12 @@
     "state": "Uttarakhand",
     "city": "Haridwar",
     "area": "Rishikesh\nDehradun\nHaridwar\nRoorkee",
-    "url": ""
+    "url": "",
+    "pincode": "249401",
+    "districts": [
+      "Haridwar",
+      "Dehradun"
+    ]
   },
   {
     "name": "Nayak Enterprises",
@@ -87,7 +133,15 @@
     "state": "Odisha",
     "city": "Jeypore",
     "area": "Nabarangpur\nKoraput\nMalkangiri\nKalahandi\nRayagada",
-    "url": ""
+    "url": "",
+    "pincode": "764001",
+    "districts": [
+      "Koraput",
+      "Nabarangpur",
+      "Malkangiri",
+      "Kalahandi",
+      "Rayagada"
+    ]
   },
   {
     "name": "Swastik Gallery",
@@ -97,7 +151,12 @@
     "state": "Rajasthan",
     "city": "Sriganganagar",
     "area": "Sriganganagar\nHanumangarh",
-    "url": ""
+    "url": "",
+    "pincode": "335001",
+    "districts": [
+      "Sri Ganganagar",
+      "Hanumangarh"
+    ]
   },
   {
     "name": "Shri Kishan Trading Co.",
@@ -107,7 +166,13 @@
     "state": "Haryana",
     "city": "Karnal",
     "area": "Karnal\nJind\nKaithal",
-    "url": ""
+    "url": "",
+    "pincode": "132001",
+    "districts": [
+      "Karnal",
+      "Jind",
+      "Kaithal"
+    ]
   },
   {
     "name": "Shri Shyam Hardware",
@@ -117,6 +182,33 @@
     "state": "Rajasthan",
     "city": "Kuchaman",
     "area": "Didwana\nKuchaman Distt",
-    "url": ""
+    "url": "",
+    "pincode": "341508",
+    "districts": [],
+    "pincodes": [
+      "341301",
+      "341302",
+      "341303",
+      "341304",
+      "341305",
+      "341306",
+      "341307",
+      "341309",
+      "341316",
+      "341317",
+      "341318",
+      "341319",
+      "341505",
+      "341506",
+      "341507",
+      "341508",
+      "341509",
+      "341512",
+      "341516",
+      "341519",
+      "341520",
+      "341533",
+      "341551"
+    ]
   }
 ]

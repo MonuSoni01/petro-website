@@ -8,8 +8,14 @@ RewriteCond %{HTTP_HOST} !^www\. [NC]
 RewriteRule ^ https://www.petroindustech.com%{REQUEST_URI} [L,R=301]
 
 # -----------------------------------------
+# OLD ADDRESSES that were in the sitemap
+RewriteRule ^blogs/from-small-shop-to-trusted-brand\.html$ /from-small-shop-to-trusted-brand.html [L,R=301]
+RewriteRule ^bathroom-accessories-manufacturers-in-jaipur\.html$ /bathroom-accessories-manufacturers-in-Jaipur.html [L,R=301]
+
+# -----------------------------------------
 # CUSTOM 404 ERROR PAGE
-ErrorDocument 404 https://www.petroindustech.com/404.html
+# (own path, not a full address: a wrong link must answer "404", not redirect)
+ErrorDocument 404 /404.html
 
 <IfModule mod_headers.c>
   Header set Cache-Control "no-cache, no-store, must-revalidate"

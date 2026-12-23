@@ -340,10 +340,10 @@ function getLocalPetroReply(string $message): ?string
     }
 
     if (containsPhrase($m, [
-        "buy online", "online store", "onlinepetro",
+        "buy online", "online store",
         "purchase online"
     ])) {
-        return "You can buy PETRO products from the official online store:\n\n"
+        return "You can see all PETRO products on our website:\n\n"
             . PETRO_STORE;
     }
 
@@ -410,7 +410,7 @@ Main contact: %s
 Email: %s
 Export contact: %s
 Export email: %s
-Online store: %s
+Products website: %s
 
 OFFICE
 Corporate Office:

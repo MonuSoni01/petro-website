@@ -1,99 +1,51 @@
-import products from './product-api-list.js';
+import { products, LABELS, slugOf, card } from './product-ui.js';
 
 const container = document.getElementById("product-sections");
 
 // ===============================
-// SELECTED PRODUCT IDs
+// HOME PAGE PRODUCTS
+// To change what shows on the home page, edit this list (top to bottom = order).
+// The slug is the part after "?" in the product page address:
+//   /bath-products/product.html?ss-robe-hook-1253
 // ===============================
 
-const selectedProductIds = [61,69,70,39,72,37,74,75 ]; 
+const HOME_PRODUCT_SLUGS = [
+    "ss-single-soap-dish-1252",
+    "ss-robe-hook-1253",
+    "ss-towel-ring-round-1255",
+    "ss-double-soap-dish-1259",
+    "ss-soap-dish-tumbler-holder-1260",
+    "liquid-soap-dispenser-2",
+    "38mm-high-strength-nylon-wall-plug",
+    "waste-pipe"
+];
 
-// ===============================
-// SLUG GENERATOR
-// ===============================
+const SHOW = 8;   // cards per category tab
 
-function generateSlug(text) {
-    return text
-        .toString()
-        .toLowerCase()
-        .trim()
-        .replace(/\s+/g, '-')
-        .replace(/[^\w\-]+/g, '')
-        .replace(/\-\-+/g, '-');
+const lists = { all: HOME_PRODUCT_SLUGS.map(slug => products.find(p => slugOf(p) === slug)).filter(Boolean) };
+Object.keys(LABELS).forEach(key => { lists[key] = products.filter(p => p.category === key).slice(0, SHOW); });
+
+function show(key) {
+    container.innerHTML = `<div class="ph-prods">${lists[key].map((p, i) => card(p, i)).join("")}</div>`;
 }
 
-// ===============================
-// FILTER PRODUCTS BY ID
-// ===============================
+const tabs = document.getElementById("productCats");
 
-const productList = products.filter(product =>
-    selectedProductIds.includes(product.id)
-);
+if (container && tabs) {
+    tabs.innerHTML = `<button type="button" class="active" data-cat="all" aria-pressed="true">Popular</button>` +
+        Object.entries(LABELS).map(([key, text]) =>
+            `<button type="button" data-cat="${key}" aria-pressed="false">${text}<small>(${products.filter(p => p.category === key).length})</small></button>`
+        ).join("");
 
-// ===============================
-// RENDER PRODUCTS
-// ===============================
-
-function renderHomeProducts() {
-
-    if (!container) return;
-
-    const row = document.createElement("div");
-    row.className = "row";
-
-    productList.forEach(product => {
-
-        const col = document.createElement("div");
-
-        col.className =
-            "col-lg-3 col-md-6 col-sm-6 mb-4";
-
-        const cleanSlug = product.slug
-            ? generateSlug(product.slug)
-            : generateSlug(product.title);
-
-        col.innerHTML = `
-
-<a href="/bath-products/product.html?${cleanSlug}">
-
-  <div class="product-card">
-
-    <div class="product-image">
-
-      <img
-        src="${product.main_image}"
-        alt="${product.title}"
-        loading="lazy"
-      >
-
-    </div>
-
-    <div class="product-info">
-
-      <h5>
-        ${product.title}
-      </h5>
-
-      <p class="price">
-
-        MRP :- ${product.newPrice}
-
-      </p>
-
-    </div>
-
-  </div>
-
-</a>
-
-`;
-
-        row.appendChild(col);
-
+    tabs.addEventListener("click", event => {
+        const button = event.target.closest("[data-cat]");
+        if (!button) return;
+        tabs.querySelectorAll("button").forEach(b => {
+            b.classList.toggle("active", b === button);
+            b.setAttribute("aria-pressed", b === button);
+        });
+        show(button.dataset.cat);
     });
 
-    container.appendChild(row);
-
+    show("all");
 }
-
-renderHomeProducts();

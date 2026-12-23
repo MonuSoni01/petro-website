@@ -1,850 +1,136 @@
-
-import products from './product-api-list.js';
-
-/* ==========================================
-   PETRO PRODUCT CATALOGUE
-   Complete Catalogue JavaScript
-========================================== */
+/* OUR PRODUCTS, and the Stainless Steel / Bath Accessories / Hardware pages.
+   <main class="pc" data-only="hardware"> shows one category; without data-only all products are shown.
+   Search, product types, sort, reset and a shareable address (?type=Hook&q=soap). */
+import { products, LABELS, safe, plain, codeOf, priceOf, imageOf, card, startEnquiryList } from './product-ui.js';
 
 const $ = id => document.getElementById(id);
+const ONLY = document.querySelector("main.pc").dataset.only || "";      // page of one category
+const PER_PAGE = 16;
+const POPULAR = ["Toilet Paper Holder", "Soap Dispenser", "Towel Rack", "SS-1251", "Glass Shelf", "Wall Plug"];
 
-const productList = Array.isArray(products) ? products : [];
+/* Product types, worked out from the product name. First match wins. */
+const TYPES = [
+  ["Soap Dispenser", /dispenser/i], ["Soap Dish", /soap dish/i], ["Tumbler Holder", /tumbler/i],
+  ["Paper Holder", /paper/i], ["Towel Rod, Ring & Rack", /towel/i], ["Shelf & Corner Set", /shelf|corner/i],
+  ["Hook", /hook|robe/i], ["Health Faucet", /faucet|jet/i], ["Nylon Sleeve & Wall Plug", /sleeve|plug|anchor|insert|gitti/i],
+  ["Kit", /kit|set/i], ["Pipe", /pipe|tube/i]
+];
+/* Hardware is all sleeves and plugs, so there the groups are sizes: "38 mm" */
+const sizeOf = p => { const m = p.title.match(/(\d+)(?:\s*×\s*\d+)?\s*mm/i); return m ? m[1] + " mm" : "Other"; };
+const typeOf = p => ONLY === "hardware" ? sizeOf(p) : (TYPES.find(([, r]) => r.test(p.title)) || ["Other"])[0];
 
+const norm = v => plain(v).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+const items = products.filter(p => !ONLY || p.category === ONLY).map((p, i) => {
+  const text = norm([p.title, p.slug, LABELS[p.category], codeOf(p), p.description, p.mtitle, p.mdescription,
+    ...[].concat(p.keyword || []), ...(p.features || []), ...(p.table || []).flatMap(r => [r.label, r.value])].join(" "));
+  return { p, i, type: typeOf(p), text, tight: text.replace(/ /g, "") };
+});
+
+/* ---------- State, read from the address ---------- */
+const url = new URLSearchParams(location.search);
 const state = {
-    query: '',
-    category: 'all',
-    sort: 'featured',
-    limit: 12,
-    view: 'grid',
-    favorites: new Set()
+  q: url.get("q") || "",
+  cat: !ONLY && LABELS[url.get("category")] ? url.get("category") : "all",
+  type: url.get("type") || "all",
+  sort: "featured", limit: PER_PAGE, view: "grid", two: false
 };
 
-const PRODUCTS_PER_PAGE = 12;
-
-const labels = {
-    'stainless-steel': 'Stainless Steel',
-    'acrylic': 'Acrylic',
-    'aluminium': 'Aluminium',
-    'aluminum': 'Aluminium',
-    'brass': 'Brass',
-    'mild-steel': 'Mild Steel',
-    'nylon-sleeves': 'Nylon Sleeves',
-    'hardware': 'Hardware'
+function found(x, skipType) {
+  if (state.cat !== "all" && x.p.category !== state.cat) return false;
+  if (!skipType && state.type !== "all" && x.type !== state.type) return false;
+  const q = norm(state.q);
+  if (!q) return true;
+  return x.tight.includes(q.replace(/ /g, "")) || q.split(" ").every(w => x.text.includes(w));
+}
+const SORT = {
+  name: (a, b) => plain(a.p.title).localeCompare(plain(b.p.title)),
+  priceLow: (a, b) => priceOf(a.p) - priceOf(b.p),
+  priceHigh: (a, b) => priceOf(b.p) - priceOf(a.p),
+  rating: (a, b) => b.p.ratingStars - a.p.ratingStars
 };
 
-const categorySymbols = {
-    'stainless-steel': '◉',
-    'acrylic': '◇',
-    'aluminium': '▱',
-    'aluminum': '▱',
-    'brass': '✦',
-    'mild-steel': '▤',
-    'nylon-sleeves': '♧',
-    'hardware': '⚙'
-};
+function render(keepLimit) {
+  if (!keepLimit) state.limit = PER_PAGE;
+  const pool = items.filter(x => found(x, true));
+  const types = [...pool.reduce((m, x) => m.set(x.type, (m.get(x.type) || 0) + 1), new Map())].sort((a, b) => ONLY === "hardware" ? parseInt(a[0]) - parseInt(b[0]) : b[1] - a[1]);
+  if (state.type !== "all" && !types.some(t => t[0] === state.type)) state.type = "all";
+  const result = items.filter(x => found(x));
+  if (SORT[state.sort]) result.sort(SORT[state.sort]);
+  const shown = result.slice(0, state.limit);
 
-const popular = [
-    'Toilet Paper Holder',
-    'Soap Dispenser',
-    'Towel Rack',
-    'SS-1251',
-    'Glass Shelf',
-    'Liquid Dispenser'
-];
+  $("pcItems").classList.toggle("is-list", state.view === "list");
+  $("pcItems").classList.toggle("is-two", state.two);
+  $("pcItems").innerHTML = shown.map((x, i) => card(x.p, keepLimit ? Math.max(0, i - (state.limit - PER_PAGE)) : i, { add: true, code: true })).join("");
+  $("pcCount").textContent = result.length ? `Showing ${shown.length} of ${result.length} products` : "";
+  $("pcEmpty").hidden = !!result.length;
+  $("pcMore").hidden = shown.length >= result.length;
+  $("pcMore").textContent = `See More Products (${result.length - shown.length} left)`;
 
-/* ==========================================
-   HELPER FUNCTIONS
-========================================== */
+  $("pcTypes").innerHTML = [["all", pool.length], ...types].map(([t, n]) =>
+    `<button type="button" data-type="${safe(t)}" class="${t === state.type ? "active" : ""}" aria-pressed="${t === state.type}">${t === "all" ? "All" : safe(t)}<small>(${n})</small></button>`).join("");
+  document.querySelectorAll("[data-tile]").forEach(b => b.setAttribute("aria-pressed", b.dataset.tile === (ONLY ? state.type : state.cat)));
+  $("pcOne").setAttribute("aria-pressed", !state.two);
+  $("pcTwo").setAttribute("aria-pressed", state.two);
 
-const norm = value =>
-    String(value ?? '')
-        .toLowerCase()
-        .trim();
+  /* What is selected right now, each with a cross, and one button to clear all */
+  const on = [state.cat !== "all" && ["cat", LABELS[state.cat]], state.type !== "all" && ["type", state.type], state.q.trim() && ["q", "“" + state.q.trim() + "”"], state.sort !== "featured" && ["sort", $("pcSort").selectedOptions[0].textContent]].filter(Boolean);
+  $("pcOn").hidden = !on.length;
+  $("pcOn").innerHTML = on.map(([k, t]) => `<button type="button" data-off="${k}" aria-label="Remove ${safe(t)}">${safe(t)} <i class="fa-solid fa-xmark"></i></button>`).join("") + '<button type="button" class="pc-reset" data-off="all"><i class="fa-solid fa-rotate-left"></i> Reset</button>';
+  $("pcGrid").setAttribute("aria-pressed", state.view === "grid");
+  $("pcList").setAttribute("aria-pressed", state.view === "list");
 
-const titleCase = value =>
-    String(value ?? '')
-        .replace(/[-_]/g, ' ')
-        .replace(/\b\w/g, char => char.toUpperCase());
-
-const label = value =>
-    labels[value] || titleCase(value || 'Products');
-
-const safe = value =>
-    String(value ?? '').replace(
-        /[&<>"']/g,
-        char => ({
-            '&': '&amp;',
-            '<': '&lt;',
-            '>': '&gt;',
-            '"': '&quot;',
-            "'": '&#39;'
-        })[char]
-    );
-
-const price = product => {
-    const raw = product.newPrice ?? product.price ?? 0;
-
-    return Number(
-        String(raw).replace(/[^\d.]/g, '')
-    ) || 0;
-};
-
-const rating = product =>
-    Math.max(
-        0,
-        Math.min(5, Number(product.ratingStars) || 0)
-    );
-
-const reviews = product =>
-    Number(
-        String(product.ratingReviews || 0)
-            .replace(/\D/g, '')
-    ) || 0;
-
-/* ==========================================
-   PRODUCT CODE / ITEM CODE
-   Supports Item Code and Product Code
-========================================== */
-
-function code(product) {
-
-    // First: direct database properties
-    const directCode =
-        product.itemCode ||
-        product.item_code ||
-        product.productCode ||
-        product.product_code ||
-        product.sku ||
-        product.code;
-
-    if (
-        directCode != null &&
-        String(directCode).trim()
-    ) {
-        return String(directCode).trim();
-    }
-
-    // Second: specifications table
-    const codeRow = (product.table || []).find(row => {
-
-        const field = String(row.label || '')
-            .toLowerCase()
-            .replace(/[^a-z0-9]/g, '');
-
-        return [
-            'itemcode',
-            'productcode',
-            'productid',
-            'modelnumber',
-            'modelno',
-            'sku',
-            'code'
-        ].includes(field);
-
-    });
-
-    if (
-        codeRow?.value != null &&
-        String(codeRow.value).trim()
-    ) {
-        return String(codeRow.value).trim();
-    }
-
-    // Third: extract from slug
-    const slugCode = String(product.slug || '')
-        .match(/[a-z]{1,4}-?\d{3,5}(?:-[a-z0-9]+)?/i);
-
-    if (slugCode) {
-        return slugCode[0].toUpperCase();
-    }
-
-    return '—';
+  const u = new URLSearchParams();
+  if (state.cat !== "all") u.set("category", state.cat);
+  if (state.type !== "all") u.set("type", state.type);
+  if (state.q) u.set("q", state.q);
+  history.replaceState(null, "", location.pathname + (u.size ? "?" + u : ""));
 }
-
-/* ==========================================
-   PRODUCT IMAGE
-========================================== */
-
-function productImage(product) {
-
-    if (product.main_image) {
-        return product.main_image;
-    }
-
-    const images = product.images || {};
-
-    for (const imageGroup of Object.values(images)) {
-
-        if (
-            Array.isArray(imageGroup) &&
-            imageGroup.length
-        ) {
-            return imageGroup[0];
-        }
-    }
-
-    return '';
+function off(k) {
+  if (k === "q" || k === "all") state.q = $("pcQuery").value = "";
+  if (k === "cat" || k === "all") state.cat = "all";
+  if (k === "type" || k === "cat" || k === "all") state.type = "all";
+  if (k === "sort" || k === "all") state.sort = $("pcSort").value = "featured";
+  render();
 }
-
-/* ==========================================
-   PRODUCT DETAIL URL
-========================================== */
-
-function detailUrl(product) {
-
-    let slug = String(product.slug || '')
-        .trim()
-        .toLowerCase();
-
-    if (!slug) {
-        slug = String(product.title || '')
-            .trim()
-            .toLowerCase()
-            .replace(/\s+/g, '-')
-            .replace(/[^\w-]/g, '')
-            .replace(/-+/g, '-');
-    }
-
-    return `/bath-products/product.html?${encodeURIComponent(slug)}`;
-}
-
-/* ==========================================
-   SEARCH NORMALIZATION
-========================================== */
-
-function searchNormalize(value) {
-
-    return norm(value)
-        .replace(/&/g, ' and ')
-        .replace(/[^a-z0-9]+/g, ' ')
-        .replace(/\s+/g, ' ')
-        .trim();
-}
-
-function searchText(product) {
-
-    const specifications = (product.table || [])
-        .flatMap(row => [
-            row.label,
-            row.value
-        ]);
-
-    const features = Array.isArray(product.features)
-        ? product.features.map(feature =>
-            typeof feature === 'object'
-                ? JSON.stringify(feature)
-                : feature
-        )
-        : [];
-
-    const keywords = Array.isArray(product.keyword)
-        ? product.keyword
-        : [product.keyword || ''];
-
-    return [
-        product.title,
-        product.slug,
-        product.category,
-        label(product.category),
-        code(product),
-        product.description,
-        product.mtitle,
-        product.mdescription,
-        ...keywords,
-        ...features,
-        ...specifications
-    ].filter(Boolean).join(' ');
-}
-
-/* ==========================================
-   UNIVERSAL LIVE SEARCH
-========================================== */
-
-function matches(product) {
-
-    // Category filtering
-    if (
-        state.category !== 'all' &&
-        product.category !== state.category
-    ) {
-        return false;
-    }
-
-    if (!state.query) {
-        return true;
-    }
-
-    const rawText = norm(searchText(product));
-    const normalizedText = searchNormalize(
-        searchText(product)
-    );
-
-    const rawQuery = norm(state.query);
-    const normalizedQuery = searchNormalize(
-        state.query
-    );
-
-    // Exact/partial text match
-    if (rawText.includes(rawQuery)) {
-        return true;
-    }
-
-    if (!normalizedQuery) {
-        return false;
-    }
-
-    // Supports searches like:
-    // SS-1251 / SS 1251 / SS1251
-    const compactText = normalizedText.replace(/\s/g, '');
-    const compactQuery = normalizedQuery.replace(/\s/g, '');
-
-    if (compactText.includes(compactQuery)) {
-        return true;
-    }
-
-    // Multi-word search
-    return normalizedQuery
-        .split(' ')
-        .every(word => normalizedText.includes(word));
-}
-
-/* ==========================================
-   SORT PRODUCTS
-========================================== */
-
-function sorted() {
-
-    const result = productList.filter(matches);
-
-    switch (state.sort) {
-
-        case 'name':
-            result.sort((a, b) =>
-                String(a.title || '').localeCompare(
-                    String(b.title || '')
-                )
-            );
-            break;
-
-        case 'priceLow':
-            result.sort((a, b) =>
-                price(a) - price(b)
-            );
-            break;
-
-        case 'priceHigh':
-            result.sort((a, b) =>
-                price(b) - price(a)
-            );
-            break;
-
-        case 'rating':
-            result.sort((a, b) =>
-                rating(b) - rating(a) ||
-                reviews(b) - reviews(a)
-            );
-            break;
-
-        default:
-            // Keep original database order
-            break;
-    }
-
-    return result;
-}
-
-/* ==========================================
-   CATEGORY FILTER
-========================================== */
-
-const categories = [
-    ...new Set(
-        productList
-            .map(product => product.category)
-            .filter(Boolean)
-    )
-];
-
-function drawCategories() {
-
-    const container = $('catalogueCategories');
-
-    if (!container) return;
-
-    const counts = new Map();
-
-    categories.forEach(category => {
-
-        counts.set(
-            category,
-            productList.filter(
-                product => product.category === category
-            ).length
-        );
-
-    });
-
-    const allButton = `
-        <button
-            type="button"
-            class="category-tab ${state.category === 'all' ? 'selected' : ''}"
-            data-category="all"
-            aria-pressed="${state.category === 'all'}"
-        >
-            <span class="cat-symbol">▦</span>
-            <span>
-                All Products
-                <small>(${productList.length})</small>
-            </span>
-        </button>
-    `;
-
-    const categoryButtons = categories.map(category => {
-
-        const selected = state.category === category;
-
-        return `
-            <button
-                type="button"
-                class="category-tab ${selected ? 'selected' : ''}"
-                data-category="${safe(category)}"
-                aria-pressed="${selected}"
-            >
-                <span class="cat-symbol">
-                    ${safe(categorySymbols[category] || '▣')}
-                </span>
-
-                <span>
-                    ${safe(label(category))}
-                    <small>(${counts.get(category)})</small>
-                </span>
-            </button>
-        `;
-
-    }).join('');
-
-    container.innerHTML = allButton + categoryButtons;
-}
-
-/* ==========================================
-   PRODUCT CARD
-========================================== */
-
-function card(product) {
-
-    const itemCode = code(product);
-    const stars = rating(product);
-    const reviewCount = reviews(product);
-    const image = productImage(product);
-    const url = detailUrl(product);
-
-    const favoriteId = String(
-        product.id ?? product.slug ?? product.title
-    );
-
-    const isFavorite = state.favorites.has(favoriteId);
-
-    const filledStars = Math.round(stars);
-    const emptyStars = 5 - filledStars;
-
-    const starHTML =
-        '★'.repeat(filledStars) +
-        '☆'.repeat(emptyStars);
-
-    const displayPrice =
-        product.newPrice ||
-        product.price ||
-        'Price on request';
-
-    const imageHTML = image
-        ? `
-            <img
-                loading="lazy"
-                src="${safe(image)}"
-                alt="${safe(product.title)} - ${safe(itemCode)}"
-                onerror="this.onerror=null;this.style.opacity='.2'"
-            >
-          `
-        : `
-            <div class="catalogue-no-image">
-                Image Coming Soon
-            </div>
-          `;
-
-    return `
-        <article class="catalogue-card">
-
-            <div class="catalogue-image">
-
-                <span class="category-pill">
-                    ${safe(label(product.category))}
-                </span>
-
-                <button
-                    class="favorite ${isFavorite ? 'saved' : ''}"
-                    type="button"
-                    data-fav="${safe(favoriteId)}"
-                    aria-label="${isFavorite ? 'Remove favorite' : 'Add favorite'}"
-                    aria-pressed="${isFavorite}"
-                >
-                    ${isFavorite ? '♥' : '♡'}
-                </button>
-
-                <a
-                    href="${safe(url)}"
-                    aria-label="View ${safe(product.title)}"
-                >
-                    ${imageHTML}
-                </a>
-
-            </div>
-
-            <div class="catalogue-card-body">
-
-                <div class="item-code">
-                    ${safe(itemCode)}
-                </div>
-
-                <h2>
-                    <a href="${safe(url)}">
-                        ${safe(product.title)}
-                    </a>
-                </h2>
-
-                <div class="rating-line">
-
-                    <span
-                        class="stars"
-                        aria-label="${stars} out of 5 stars"
-                    >
-                        ${starHTML}
-                    </span>
-
-                    <span class="review-count">
-                        (${reviewCount} Reviews)
-                    </span>
-
-                </div>
-
-                <div class="card-price">
-                    ${safe(displayPrice)}
-                </div>
-
-                <a
-                    class="details-btn"
-                    href="${safe(url)}"
-                >
-                    View Details
-                    <span>→</span>
-                </a>
-
-            </div>
-
-        </article>
-    `;
-}
-
-/* ==========================================
-   RENDER PRODUCTS
-========================================== */
-
-function render() {
-
-    const result = sorted();
-
-    const shown = result.slice(0, state.limit);
-
-    const grid = $('catalogueGrid');
-
-    if (!grid) return;
-
-    grid.classList.toggle(
-        'list-view',
-        state.view === 'list'
-    );
-
-    grid.innerHTML = shown.map(card).join('');
-
-    // Product count
-    const countElement = $('catalogueCount');
-
-    if (countElement) {
-
-        countElement.textContent = result.length
-            ? `Showing 1 – ${shown.length} of ${result.length} products`
-            : 'Showing 0 products';
-
-    }
-
-    // No results
-    const emptyElement = $('catalogueEmpty');
-
-    if (emptyElement) {
-        emptyElement.hidden = result.length !== 0;
-    }
-
-    // Load More
-    const loadMoreButton = $('catalogueLoadMore');
-
-    if (loadMoreButton) {
-        loadMoreButton.hidden =
-            shown.length >= result.length;
-    }
-
-    // Category state
-    drawCategories();
-
-    // View buttons
-    const gridButton = $('gridView');
-    const listButton = $('listView');
-
-    if (gridButton) {
-
-        gridButton.classList.toggle(
-            'active',
-            state.view === 'grid'
-        );
-
-        gridButton.setAttribute(
-            'aria-pressed',
-            String(state.view === 'grid')
-        );
-    }
-
-    if (listButton) {
-
-        listButton.classList.toggle(
-            'active',
-            state.view === 'list'
-        );
-
-        listButton.setAttribute(
-            'aria-pressed',
-            String(state.view === 'list')
-        );
-    }
-}
-
-/* ==========================================
-   POPULAR SEARCHES
-========================================== */
-
-const popularContainer = $('popularSearches');
-
-if (popularContainer) {
-
-    popularContainer.insertAdjacentHTML(
-        'beforeend',
-        popular.map(text => `
-            <button
-                type="button"
-                data-search="${safe(text)}"
-            >
-                ${safe(text)}
-            </button>
-        `).join('')
-    );
-
-    popularContainer.addEventListener('click', event => {
-
-        const button = event.target.closest('[data-search]');
-
-        if (!button) return;
-
-        const query = button.dataset.search;
-
-        const searchInput = $('catalogueQuery');
-
-        if (searchInput) {
-            searchInput.value = query;
-        }
-
-        state.query = norm(query);
-        state.category = 'all';
-        state.limit = PRODUCTS_PER_PAGE;
-
-        render();
-    });
-}
-
-/* ==========================================
-   SEARCH FORM
-========================================== */
-
-const searchForm = $('catalogueSearch');
-
-if (searchForm) {
-
-    searchForm.addEventListener('submit', event => {
-
-        event.preventDefault();
-
-        state.query = norm(
-            $('catalogueQuery')?.value
-        );
-
-        state.limit = PRODUCTS_PER_PAGE;
-
-        render();
-    });
-}
-
-/* ==========================================
-   LIVE SEARCH
-========================================== */
-
-const searchInput = $('catalogueQuery');
-
-if (searchInput) {
-
-    searchInput.addEventListener('input', event => {
-
-        state.query = norm(event.target.value);
-        state.limit = PRODUCTS_PER_PAGE;
-
-        render();
-    });
-}
-
-/* ==========================================
-   CATEGORY CLICK
-========================================== */
-
-const categoryContainer = $('catalogueCategories');
-
-if (categoryContainer) {
-
-    categoryContainer.addEventListener('click', event => {
-
-        const button = event.target.closest(
-            '[data-category]'
-        );
-
-        if (!button) return;
-
-        state.category = button.dataset.category;
-        state.limit = PRODUCTS_PER_PAGE;
-
-        render();
-    });
-}
-
-/* ==========================================
-   SORT CHANGE
-========================================== */
-
-const sortSelect = $('catalogueSort');
-
-if (sortSelect) {
-
-    sortSelect.addEventListener('change', event => {
-
-        state.sort = event.target.value;
-        state.limit = PRODUCTS_PER_PAGE;
-
-        render();
-    });
-}
-
-/* ==========================================
-   GRID / LIST VIEW
-========================================== */
-
-const gridButton = $('gridView');
-
-if (gridButton) {
-
-    gridButton.addEventListener('click', () => {
-
-        state.view = 'grid';
-
-        render();
-    });
-}
-
-const listButton = $('listView');
-
-if (listButton) {
-
-    listButton.addEventListener('click', () => {
-
-        state.view = 'list';
-
-        render();
-    });
-}
-
-/* ==========================================
-   LOAD MORE
-========================================== */
-
-const loadMoreButton = $('catalogueLoadMore');
-
-if (loadMoreButton) {
-
-    loadMoreButton.addEventListener('click', () => {
-
-        state.limit += PRODUCTS_PER_PAGE;
-
-        render();
-    });
-}
-
-/* ==========================================
-   RESET FILTERS
-========================================== */
-
-const resetButton = $('catalogueReset');
-
-if (resetButton) {
-
-    resetButton.addEventListener('click', () => {
-
-        state.query = '';
-        state.category = 'all';
-        state.sort = 'featured';
-        state.limit = PRODUCTS_PER_PAGE;
-
-        if ($('catalogueQuery')) {
-            $('catalogueQuery').value = '';
-        }
-
-        if ($('catalogueSort')) {
-            $('catalogueSort').value = 'featured';
-        }
-
-        render();
-    });
-}
-
-/* ==========================================
-   FAVORITES
-========================================== */
-
-const catalogueGrid = $('catalogueGrid');
-
-if (catalogueGrid) {
-
-    catalogueGrid.addEventListener('click', event => {
-
-        const button = event.target.closest('[data-fav]');
-
-        if (!button) return;
-
-        const id = button.dataset.fav;
-
-        if (state.favorites.has(id)) {
-            state.favorites.delete(id);
-        } else {
-            state.favorites.add(id);
-        }
-
-        render();
-    });
-}
-
-/* ==========================================
-   INITIALIZE CATALOGUE
-========================================== */
-
+const toResults = () => $("pcBar").scrollIntoView({ behavior: "smooth", block: "start" });
+
+/* ---------- Category tiles ---------- */
+const first = list => imageOf(list.find(p => p.main_image) || {});
+const tiles = ONLY
+  ? [...items.reduce((m, x) => m.set(x.type, [...(m.get(x.type) || []), x.p]), new Map())].sort((a, b) => ONLY === "hardware" ? parseInt(a[0]) - parseInt(b[0]) : b[1].length - a[1].length).map(([t, l]) => [t, t, l.length, first(l)])
+  : [["all", "All Products", products.length, first(products)], ...Object.keys(LABELS).map(k => { const l = products.filter(p => p.category === k); return [k, LABELS[k], l.length, first(l.slice(1))]; })];
+$("pcTiles").innerHTML = tiles.map(([k, t, n, img]) => `<button type="button" data-tile="${safe(k)}"><img src="${safe(img)}" alt=""><span><b>${safe(t)}</b>${n} product${n > 1 ? "s" : ""}</span></button>`).join("");
+$("pcTiles").addEventListener("click", e => {
+  const b = e.target.closest("[data-tile]");
+  if (!b) return;
+  if (ONLY) state.type = state.type === b.dataset.tile ? "all" : b.dataset.tile;
+  else { state.cat = b.dataset.tile; state.type = "all"; }
+  render(); toResults();
+});
+
+/* ---------- Search ---------- */
+$("pcQuery").value = state.q;
+let wait;
+$("pcQuery").addEventListener("input", e => { clearTimeout(wait); wait = setTimeout(() => { state.q = e.target.value; state.type = "all"; render(); }, 150); });
+$("pcSearch").addEventListener("submit", e => { e.preventDefault(); clearTimeout(wait); state.q = $("pcQuery").value; render(); toResults(); });
+if ($("pcPopular")) $("pcPopular").innerHTML = "<span>Popular:</span>" + POPULAR.map(t => `<button type="button">${t}</button>`).join("");
+$("pcPopular")?.addEventListener("click", e => {
+  if (e.target.tagName !== "BUTTON") return;
+  state.q = $("pcQuery").value = e.target.textContent;
+  state.cat = state.type = "all";
+  render(); toResults();
+});
+
+/* ---------- Toolbar ---------- */
+$("pcTypes").addEventListener("click", e => { const b = e.target.closest("[data-type]"); if (b) { state.type = b.dataset.type; render(); } });
+$("pcSort").addEventListener("change", e => { state.sort = e.target.value; render(); });
+$("pcGrid").addEventListener("click", () => { state.view = "grid"; render(true); });
+$("pcList").addEventListener("click", () => { state.view = "list"; render(true); });
+$("pcMore").addEventListener("click", () => { state.limit += PER_PAGE; render(true); });
+$("pcOne").addEventListener("click", () => { state.two = false; render(true); });     // phones: 1 or 2 in a row
+$("pcTwo").addEventListener("click", () => { state.two = true; render(true); });
+$("pcReset").addEventListener("click", () => off("all"));
+$("pcOn").addEventListener("click", e => { const b = e.target.closest("[data-off]"); if (b) off(b.dataset.off); });
+
+startEnquiryList();
 render();

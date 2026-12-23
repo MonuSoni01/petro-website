@@ -452,13 +452,15 @@ function payloadFor(form) {
         }
         if (result.warnings.length) console.warn('PETRO integration warnings:', result.warnings);
 
+        document.dispatchEvent(new CustomEvent('petro:lead-sent'));
+
         showThankYouPopup(result.warnings);
 
       } catch(error) {
 
         console.error('Petro form submission:',error);
 
-        status.textContent='Could not confirm submission. Check the Sheet before trying again. ' + error.message;
+        status.textContent='Sorry, we could not confirm your enquiry. Please try again, or call us at +91-8000007336.';
 
       } finally {if(button){button.disabled=false;button.innerHTML=previous;}}
 

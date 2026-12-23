@@ -2184,3 +2184,7 @@
         width: 100%;
     }
 }
+
+/* Mobile: let the wide product table scroll inside its box instead of stretching the page */
+:has(> .table-scroll) { min-width: 0; }
+.table-scroll { max-width: 100%; overflow-x: auto; }

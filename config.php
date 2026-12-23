@@ -44,7 +44,7 @@ define("PETRO_CATALOGUE_PAGE", PETRO_WEBSITE . "/catalogue.html");
 define("PETRO_CPP_PAGE", PETRO_WEBSITE . "/petro-channel-partner-program.html");
 define("PETRO_DEALER_PAGE", PETRO_WEBSITE . "/find-a-distributor.html");
 define("PETRO_CONTACT_PAGE", PETRO_WEBSITE . "/contact.html");
-define("PETRO_STORE", "https://onlinepetro.com/");
+define("PETRO_STORE", PETRO_WEBSITE . "/");
 
 /*
 |--------------------------------------------------------------------------
