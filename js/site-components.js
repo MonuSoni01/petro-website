@@ -79,7 +79,7 @@
             </ul>
           </div>
         </div>
-        <div class="col-lg-4 col-md-12 d-flex justify-content-center">
+        <div class="col-lg-4 col-md-12 d-none d-lg-flex justify-content-center">
           <div class="contact-details">
             <ul class="d-lg-flex">
               <li>
@@ -128,18 +128,17 @@
         <a class="navbar-brand" href="https://www.petroindustech.com">
           <img src="/images/logo.webp" alt="logo" class="img-fluid img-responsive" />
         </a>
-
-        <a target="_blank" href="https://share.google/YKZaxUm0EUU6sx56k" class="d-md-none d-block ml-2">
-          <img src="/images/location.webp" alt="Call now" class="img-fluid" width="45px" id="whatsapp-icon" />
-        </a>
       </div>
 
-      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse"
-        data-target="#navbarResponsive">
-        <span class="fas fa-bars"></span>
-      </button>
+      <!-- PHONE: map and menu buttons, same size -->
+      <div class="nav-tools">
+        <a class="nav-tool" target="_blank" rel="noopener" href="https://share.google/YKZaxUm0EUU6sx56k" aria-label="Find us on map"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
+        <button class="nav-tool nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navbarResponsive"><span></span><span></span><span></span></button>
+      </div>
+      <div class="nav-shade" data-nav-close></div>
 
-      <div class="collapse navbar-collapse" id="navbarResponsive" style="width: 100%">
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <div class="nav-head"><img src="/images/logo.webp" alt="Petro Industech"><button type="button" class="nav-tool" data-nav-close aria-label="Close menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
         <ul class="navbar-nav ml-auto">
 
           <li class="nav-item">
@@ -158,6 +157,9 @@
               ABOUT <i class="fas fa-sort-down dropdown-icon"></i>
             </a>
             <div class="dropdown-menu dropdown-menu-right">
+              <a class="dropdown-item d-lg-none" href="/about.html">
+                About Us
+              </a>
               <a class="dropdown-item" href="/from-small-shop-to-trusted-brand.html">
                 Founder Journey
               </a> <a class="dropdown-item" href="/nitesh-khurana.html">
@@ -172,6 +174,9 @@
               PRODUCTS <i class="fas fa-sort-down dropdown-icon"></i>
             </a>
             <div class="dropdown-menu dropdown-menu-right">
+              <a class="dropdown-item d-lg-none" href="/our-products.html">
+                All Products
+              </a>
               <a class="dropdown-item" href="/stainless-steel.html">
                 Stainless Steel
               </a>
@@ -197,6 +202,9 @@
               OUR BLOGS <i class="fas fa-sort-down dropdown-icon"></i>
             </a>
             <div class="dropdown-menu dropdown-menu-right">
+              <a class="dropdown-item d-lg-none" href="/our-blogs.html">
+                All Blogs
+              </a>
               <a class="dropdown-item" href="/press-media.html">
                 Press & Media
               </a>
@@ -220,6 +228,10 @@
           </li>
 
         </ul>
+        <div class="nav-foot">
+          <a href="tel:+918000007336" data-track-event="call_click" data-track-label="Menu_Call"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call</a>
+          <a href="https://wa.me/918000007336" target="_blank" rel="noopener" data-track-event="whatsapp_click" data-track-label="Menu_WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+        </div>
       </div>
     </div>
   </nav>`;
@@ -425,15 +437,46 @@
       dropdown.addEventListener("mouseleave", () => {
         if (window.innerWidth >= 992) dropdown.classList.remove("show");
       });
-      // First tap opens the submenu, second tap follows the link.
-      dropdown.querySelector(".nav-link").addEventListener("click", event => {
-        if (window.innerWidth < 992 && !dropdown.classList.contains("show")) {
-          event.preventDefault();
-          closeAll();
-          dropdown.classList.add("show");
-        }
+      // Phone: a tap opens or closes the submenu. Its first line is the main page (About Us, All Products, All Blogs).
+      const link = dropdown.querySelector(".nav-link");
+      link.addEventListener("click", event => {
+        if (window.innerWidth >= 992) return;
+        event.preventDefault();
+        const open = !dropdown.classList.contains("show");
+        closeAll();
+        dropdown.classList.toggle("show", open);
+        dropdowns.forEach(d => d.querySelector(".nav-link").setAttribute("aria-expanded", d.classList.contains("show")));
       });
     });
+  }
+
+  /* ---------- Phone menu: slides in from the right ---------- */
+  function bindDrawer(root) {
+    const burger = root.querySelector(".nav-burger"), panel = root.querySelector("#navbarResponsive");
+    const isOpen = () => document.documentElement.classList.contains("nav-open");
+    function set(open) {
+      document.documentElement.classList.toggle("nav-open", open);
+      burger.setAttribute("aria-expanded", open);
+      if (open) setTimeout(() => panel.querySelector("[data-nav-close]").focus({ preventScroll: true }), 60);
+      else burger.focus({ preventScroll: true });
+    }
+    panel.querySelectorAll(".navbar-nav > li").forEach((li, i) => li.style.setProperty("--i", i));
+    burger.addEventListener("click", () => set(!isOpen()));
+    root.querySelectorAll("[data-nav-close]").forEach(b => b.addEventListener("click", () => set(false)));
+    document.addEventListener("keydown", e => {
+      if (!isOpen()) return;
+      if (e.key === "Escape") set(false);
+      if (e.key === "Tab") {                                  // keyboard stays inside the open menu
+        const all = Array.from(panel.querySelectorAll("a, button")).filter(x => x.offsetParent && getComputedStyle(x).visibility !== "hidden");
+        const edge = e.shiftKey ? all[0] : all[all.length - 1];
+        if (document.activeElement === edge) { e.preventDefault(); (e.shiftKey ? all[all.length - 1] : all[0]).focus(); }
+      }
+    });
+    let x0 = 0, y0 = 0;                                       // swipe right closes it
+    panel.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    panel.addEventListener("touchend", e => { const t = e.changedTouches[0]; if (t.clientX - x0 > 70 && Math.abs(t.clientY - y0) < 60) set(false); });
+    window.addEventListener("resize", () => { if (window.innerWidth >= 992) document.documentElement.classList.remove("nav-open"); });
+    window.addEventListener("pageshow", e => { if (e.persisted) document.documentElement.classList.remove("nav-open"); });
   }
 
   class PetroHeader extends HTMLElement {
@@ -449,6 +492,7 @@
       if (this.hasAttribute("bordered")) this.querySelector(".top-nav").style.borderBottom = "1px solid #000";
 
       bindDropdowns(this);
+      bindDrawer(this);
     }
   }
 

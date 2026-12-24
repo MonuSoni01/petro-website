@@ -5785,3 +5785,84 @@ OUTER .cpp-wrap {
     height: 500px;
     border-radius: 12px;
 }
+/* ==========================================================================
+   PHONE AND TABLET HEADER (below 992px). The computer header is not touched.
+   Markup and behaviour: /js/site-components.js
+   ========================================================================== */
+.nav-tools, .nav-shade, .nav-head, .nav-foot { display: none; }
+@media (min-width: 992px) { #navbarResponsive { width: 100%; } }
+
+@media (max-width: 991.98px) {
+  .top-bar { padding: 5px 0; }
+  .top-bar .row { margin: 0; }
+  .top-bar .row > div:first-child { flex: 0 0 100%; max-width: 100%; }
+  .top-bar .row > div:last-child { display: none !important; }
+  .top-bar .contact-details { margin: 0 auto; text-align: center; }
+  .top-bar .contact-details ul { float: none; justify-content: center; }
+  .top-bar .contact-details ul li { font-size: 13px; line-height: 24px; padding: 0 8px; white-space: nowrap; }
+
+  .top-nav.navbar { padding: 7px 0; box-shadow: 0 6px 16px -12px rgba(10, 60, 62, .55); }
+  .top-nav > .container { flex-wrap: nowrap; padding: 0 16px; }
+  .top-nav .navbar-brand { padding: 0; margin: 0; }
+  .top-nav .navbar-brand img { max-height: 46px; display: block; }
+
+  .nav-tools { display: flex; align-items: center; gap: 10px; }
+  .nav-tool { width: 44px; height: 44px; flex: none; display: grid; place-items: center; padding: 0; border: 0; border-radius: 14px; background: #e6f3f3; color: #108082; font-size: 19px; cursor: pointer; }
+  a.nav-tool .fa-location-dot { color: #d62828; }
+  .nav-tool:focus-visible, .top-nav .nav-link:focus-visible { outline: 3px solid #e0a800; outline-offset: 2px; }
+  .nav-burger { background: #108082; align-content: center; gap: 5px; }
+  .nav-burger span { width: 20px; height: 2.5px; border-radius: 2px; background: #fff; transition: transform .35s, opacity .2s, width .35s; }
+  .nav-burger span:nth-child(2) { width: 14px; justify-self: start; margin-left: 12px; }
+  .nav-open .nav-burger span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+  .nav-open .nav-burger span:nth-child(2) { opacity: 0; }
+  .nav-open .nav-burger span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+  .nav-shade { display: block; position: fixed; inset: 0; background: rgba(4, 34, 35, .6); opacity: 0; visibility: hidden; transition: opacity .35s, visibility .35s; }
+  .top-nav .navbar-collapse.collapse { position: fixed; top: 0; right: 0; bottom: 0; z-index: 2; width: min(84vw, 340px); height: 100vh; height: 100dvh; display: flex !important; flex-direction: column; align-items: stretch; overflow-y: auto; overscroll-behavior: contain; background: #fff; border-radius: 26px 0 0 26px; transform: translateX(105%); visibility: hidden; transition: transform .45s cubic-bezier(.2, .8, .25, 1), visibility .45s; }
+  .nav-open { overflow: hidden; }
+  .nav-open .top-nav { position: relative; z-index: 10050; animation: none; }
+  .nav-open .top-nav.fixed-menu { position: fixed; }
+  .nav-open .nav-shade { opacity: 1; visibility: visible; }
+  .nav-open .top-nav .navbar-collapse.collapse { transform: none; visibility: visible; box-shadow: -20px 0 50px rgba(0, 0, 0, .3); }
+
+  .nav-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 12px 22px; border-bottom: 1px solid #e3eaea; position: sticky; top: 0; z-index: 1; background: #fff; }
+  .nav-head img { height: 44px; width: auto; }
+  .top-nav .navbar-collapse .navbar-nav { flex: 1 0 auto; margin: 0 !important; padding: 8px 14px 16px; }
+  .top-nav .navbar-nav > li { opacity: 0; translate: 34px 0; transition: opacity .35s, translate .45s cubic-bezier(.2, .8, .25, 1); }
+  .nav-open .top-nav .navbar-nav > li { opacity: 1; translate: none; transition-delay: calc(.12s + var(--i, 0) * 45ms); }
+  .navbar-expand-lg.top-nav .navbar-nav .nav-link { min-height: 50px; padding: 0 12px; border-radius: 14px; font-size: 15px; font-weight: 500; color: #1f2b2b; }
+  .navbar-expand-lg.top-nav .navbar-nav .nav-link:active { background: #eef6f6; }
+  .navbar-expand-lg.top-nav .navbar-nav .nav-link.active { background: #e6f3f3; color: #108082; }
+  .navbar-expand-lg.top-nav .navbar-nav .nav-link::before, .navbar-expand-lg.top-nav .navbar-nav .nav-link::after { display: none !important; }
+  .top-nav .dropdown-icon { width: 32px; height: 32px; margin: 0 !important; display: grid; place-items: center; border-radius: 50%; background: #f0f4f4; transition: transform .35s, background .3s; }
+  .top-nav .dropdown-icon::before { content: "\f078"; font-size: 12px; }
+  .top-nav .custom-dropdown.show .dropdown-icon { transform: rotate(180deg); background: #ffd21f; }
+
+  /* submenu opens and closes smoothly */
+  .navbar-expand-lg.top-nav .navbar-nav .dropdown-menu { position: static; float: none; display: block; width: auto; max-height: 0; margin: 0 0 0 22px; padding: 0 0 0 14px; border: 0; border-left: 2px solid #cfe5e5; border-radius: 0; box-shadow: none; overflow: hidden; opacity: 0; visibility: hidden; transition: max-height .4s ease, opacity .3s, visibility .4s; }
+  .navbar-expand-lg.top-nav .navbar-nav .custom-dropdown.show .dropdown-menu { max-height: 320px; opacity: 1; visibility: visible; }
+  .navbar-expand-lg.top-nav .navbar-nav .dropdown-menu .dropdown-item, .navbar-expand-lg.top-nav .navbar-nav .dropdown-menu .dropdown-item:last-child { display: flex; align-items: center; min-height: 44px; margin: 0; padding: 0 8px; font-size: 15px; font-weight: 400; color: #3b4a4a; white-space: normal; }
+  .top-nav .navbar-nav .btn { width: 100%; min-height: 50px; margin-top: 12px; display: grid; place-items: center; border-radius: 26px; font-weight: 600; background: #108082; border-color: #108082; }
+
+  .nav-foot { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 14px 16px calc(16px + env(safe-area-inset-bottom)); border-top: 1px solid #e3eaea; }
+  .nav-foot a { min-height: 48px; display: flex; align-items: center; justify-content: center; gap: 9px; border-radius: 24px; background: #ffd21f; color: #16292a; font-size: 15px; font-weight: 600; text-decoration: none; }
+  .nav-foot a + a { background: #128c4b; color: #fff; }
+}
+@media (max-width: 991.98px) and (prefers-reduced-motion: reduce) {
+  .top-nav .navbar-collapse.collapse, .nav-shade, .top-nav .navbar-nav > li, .top-nav .dropdown-menu, .nav-burger span { transition: none !important; }
+}
+
+/* PHONE BANNER: the whole picture is always visible. Spare space is filled with the same picture, blurred.
+   --banner is the shape of the tallest banner, measured by js/home.js. */
+@media (max-width: 767.98px) {
+  .slider-main .carousel, .slider-main .carousel-inner, .slider-main .carousel-item { height: auto; min-height: 0; aspect-ratio: var(--banner, 4 / 5); }
+  .slider-main .carousel-item { overflow: hidden; }
+  .slider-main .carousel-item::before, .slider-main .carousel-item::after { content: ""; position: absolute; background-image: inherit; background-repeat: no-repeat; background-position: center; }
+  .slider-main .carousel-item::before { inset: -30px; background-size: cover; filter: blur(16px) brightness(.8); }
+  .slider-main .carousel-item::after { inset: 0; background-size: contain; pointer-events: none; }
+  .slider-main .carousel-item > a { position: relative; z-index: 2; }
+  .slider-main .carousel-item > .banner-btn { position: absolute; }
+  .slider-main .carousel-control-prev, .slider-main .carousel-control-next { display: none; }   /* they covered the text; swipe and dots work */
+}
+@media (max-width: 355px) { .top-bar .contact-details ul li { font-size: 11.5px; padding: 0 5px; } }
+@media (max-width: 355px) { .award-card { max-width: 100%; min-width: 0; } }

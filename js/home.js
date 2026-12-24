@@ -1,6 +1,21 @@
 /* PETRO HOME PAGE: sliders and videos. The enquiry form is in /js/enquiry.js */
 (function () {
   "use strict";
+
+  /* ---------- Phone banner: takes the shape of the tallest picture, so no banner is cut ---------- */
+  const slides = document.querySelectorAll("#mobileCarousel .carousel-item");
+  if (slides.length && matchMedia("(max-width: 767.98px)").matches) {
+    let tall = 0;
+    slides.forEach(el => {
+      const im = new Image();
+      im.onload = () => {
+        const r = im.naturalHeight / im.naturalWidth;
+        if (r > tall) { tall = r; document.getElementById("mobileCarousel").style.setProperty("--banner", "1 / " + Math.min(r, 1.45).toFixed(4)); }
+      };
+      im.src = (el.style.backgroundImage.match(/url\(["']?([^"')]+)/) || [])[1] || "";
+    });
+  }
+
   const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
