@@ -7191,6 +7191,3355 @@ var products = [
         "value": "96 Pcs"
       }
     ]
+  },{
+    "id": 110,
+    "category": "stainless-steel",
+    "slug": "ss-toilet-paper-holder-regal-1160",
+    "title": "SS Toilet Paper Holder (Regal)",
+    "mtitle": "Toilet Paper Holder Regal Manufacturer | Petro",
+    "mdescription": "Explore the Petro Regal toilet paper holder in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Toilet Paper Holder Manufacturer India",
+      "Regal Bathroom Accessories",
+      "Mirror Chrome Toilet Paper Holder",
+      "Stainless Steel Toilet Paper Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹910.00",
+    "description": "The Petro Industech Regal toilet paper holder keeps a toilet roll within easy reach. Its mirror chrome finish and rectangular wall bracket complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Convenient toilet roll storage",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Rectangular wall bracket",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1160.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1160.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Toilet Paper Holder (Regal)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1160"
+      },
+      {
+        "label": "Series",
+        "value": "Regal"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Width",
+        "value": "130 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "66 mm"
+      },
+      {
+        "label": "Height",
+        "value": "148 mm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "81 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "81 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "category": "stainless-steel",
+    "slug": "ss-single-soap-dish-regal-1161",
+    "title": "SS Single Soap Dish (Regal)",
+    "mtitle": "Single Soap Dish Regal Manufacturer | Petro",
+    "mdescription": "Explore the Petro Regal single soap dish in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Single Soap Dish Manufacturer India",
+      "Regal Bathroom Accessories",
+      "Mirror Chrome Single Soap Dish",
+      "Stainless Steel Single Soap Dish Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹590.00",
+    "description": "The Petro Industech Regal single soap dish provides a dedicated place for a soap bar. Its mirror chrome finish and rectangular wall bracket complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Slotted soap tray allows drainage",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Rectangular wall bracket",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1161.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1161.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Single Soap Dish (Regal)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1161"
+      },
+      {
+        "label": "Series",
+        "value": "Regal"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Width",
+        "value": "123 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "135 mm"
+      },
+      {
+        "label": "Height",
+        "value": "65 mm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "320 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "320 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "category": "stainless-steel",
+    "slug": "ss-towel-ring-regal-1162",
+    "title": "SS Towel Ring (Regal)",
+    "mtitle": "Towel Ring Regal Manufacturer | Petro",
+    "mdescription": "Explore the Petro Regal towel ring in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Ring Manufacturer India",
+      "Regal Bathroom Accessories",
+      "Mirror Chrome Towel Ring",
+      "Stainless Steel Towel Ring Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹610.00",
+    "description": "The Petro Industech Regal towel ring keeps hand towels within reach. Its mirror chrome finish and rectangular wall bracket complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Open-ended ring for easy towel access",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Rectangular wall bracket",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1162.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1162.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Ring (Regal)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1162"
+      },
+      {
+        "label": "Series",
+        "value": "Regal"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "160 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "160 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "category": "stainless-steel",
+    "slug": "ss-double-soap-dish-regal-1163",
+    "title": "SS Double Soap Dish (Regal)",
+    "mtitle": "Double Soap Dish Regal Manufacturer | Petro",
+    "mdescription": "Explore the Petro Regal double soap dish in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Double Soap Dish Manufacturer India",
+      "Regal Bathroom Accessories",
+      "Mirror Chrome Double Soap Dish",
+      "Stainless Steel Double Soap Dish Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,100.00",
+    "description": "The Petro Industech Regal double soap dish organises two soap bars in separate trays. Its mirror chrome finish and rectangular wall bracket complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Two separate slotted soap trays",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Rectangular wall bracket",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1163.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1163.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Double Soap Dish (Regal)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1163"
+      },
+      {
+        "label": "Series",
+        "value": "Regal"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "160 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "160 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rod-24-regal-1164",
+    "title": "SS Towel Rod 24\" (Regal)",
+    "mtitle": "Towel Rod Regal Manufacturer | Petro",
+    "mdescription": "Explore the Petro Regal towel rod (24\") in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rod Manufacturer India",
+      "Regal Bathroom Accessories",
+      "Mirror Chrome Towel Rod",
+      "Stainless Steel Towel Rod Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,050.00",
+    "description": "The Petro Industech Regal towel rod provides a rail for hanging towels. Its mirror chrome finish and rectangular wall bracket complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Horizontal rail for towel storage",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Rectangular wall bracket",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "24\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1164.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1164.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rod 24\" (Regal)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1164"
+      },
+      {
+        "label": "Series",
+        "value": "Regal"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "24\""
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "6 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "72 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "72 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rack-with-hook-24-regal-1165",
+    "title": "SS Towel Rack With Hook 24\" (Regal)",
+    "mtitle": "Towel Rack With Hook Regal Manufacturer | Petro",
+    "mdescription": "Explore the Petro Regal towel rack with hook (24\") in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rack With Hook Manufacturer India",
+      "Regal Bathroom Accessories",
+      "Mirror Chrome Towel Rack With Hook",
+      "Stainless Steel Towel Rack With Hook Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,660.00",
+    "description": "The Petro Industech Regal towel rack with hook provides shelf space and additional hanging points for towels. Its mirror chrome finish and rectangular wall bracket complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Multi-rail towel shelf with hooks",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Rectangular wall bracket",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "24\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1165.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1165.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rack With Hook 24\" (Regal)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1165"
+      },
+      {
+        "label": "Series",
+        "value": "Regal"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "24\""
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "12 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "12 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "category": "stainless-steel",
+    "slug": "ss-toilet-paper-holder-elite-1201",
+    "title": "SS Toilet Paper Holder (Elite)",
+    "mtitle": "Toilet Paper Holder Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite toilet paper holder in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Toilet Paper Holder Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Toilet Paper Holder",
+      "Stainless Steel Toilet Paper Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,220.00",
+    "description": "The Petro Industech Elite toilet paper holder keeps a toilet roll within easy reach. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Convenient toilet roll storage",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1201.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1201.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Toilet Paper Holder (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1201"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Width",
+        "value": "150 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "80 mm"
+      },
+      {
+        "label": "Height",
+        "value": "125 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "370 gm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "category": "stainless-steel",
+    "slug": "ss-single-soap-dish-elite-1202",
+    "title": "SS Single Soap Dish (Elite)",
+    "mtitle": "Single Soap Dish Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite single soap dish in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Single Soap Dish Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Single Soap Dish",
+      "Stainless Steel Single Soap Dish Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹890.00",
+    "description": "The Petro Industech Elite single soap dish provides a dedicated place for a soap bar. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Slotted soap tray allows drainage",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1202.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1202.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Single Soap Dish (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1202"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Width",
+        "value": "120 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "145 mm"
+      },
+      {
+        "label": "Height",
+        "value": "90 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "235 gm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "category": "stainless-steel",
+    "slug": "ss-robe-hook-elite-1203",
+    "title": "SS Robe Hook (Elite)",
+    "mtitle": "Robe Hook Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite robe hook in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Robe Hook Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Robe Hook",
+      "Stainless Steel Robe Hook Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹530.00",
+    "description": "The Petro Industech Elite robe hook provides a dedicated hanging point for robes and towels. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Compact hook for hanging essentials",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1203.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1203.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Robe Hook (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1203"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Width",
+        "value": "53 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "67 mm"
+      },
+      {
+        "label": "Height",
+        "value": "78 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "160 gm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "6 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "6 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "72 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "72 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "category": "stainless-steel",
+    "slug": "ss-towel-ring-elite-1205",
+    "title": "SS Towel Ring (Elite)",
+    "mtitle": "Towel Ring Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite towel ring in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Ring Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Towel Ring",
+      "Stainless Steel Towel Ring Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹890.00",
+    "description": "The Petro Industech Elite towel ring keeps hand towels within reach. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Open-ended ring for easy towel access",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1205.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1205.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Ring (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1205"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "category": "stainless-steel",
+    "slug": "ss-glass-tumbler-holder-elite-1207",
+    "title": "SS Glass Tumbler Holder (Elite)",
+    "mtitle": "Glass Tumbler Holder Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite glass tumbler holder in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Glass Tumbler Holder Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Glass Tumbler Holder",
+      "Stainless Steel Glass Tumbler Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹890.00",
+    "description": "The Petro Industech Elite glass tumbler holder holds a glass tumbler near the wash basin. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Glass tumbler supported by a wall bracket",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1207.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1207.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Glass Tumbler Holder (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1207"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Width",
+        "value": "65 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "105 mm"
+      },
+      {
+        "label": "Height",
+        "value": "85 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "335 gm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "category": "stainless-steel",
+    "slug": "ss-glass-soap-dispenser-elite-1208",
+    "title": "SS Glass Soap Dispenser (Elite)",
+    "mtitle": "Glass Soap Dispenser Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite glass soap dispenser in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Glass Soap Dispenser Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Glass Soap Dispenser",
+      "Stainless Steel Glass Soap Dispenser Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,180.00",
+    "description": "The Petro Industech Elite glass soap dispenser keeps liquid soap accessible near the basin. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Glass container with pump dispenser",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1208.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1208.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Glass Soap Dispenser (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1208"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Width",
+        "value": "65 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "105 mm"
+      },
+      {
+        "label": "Height",
+        "value": "155 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "387 gm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "category": "stainless-steel",
+    "slug": "ss-double-soap-dish-elite-1209",
+    "title": "SS Double Soap Dish (Elite)",
+    "mtitle": "Double Soap Dish Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite double soap dish in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Double Soap Dish Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Double Soap Dish",
+      "Stainless Steel Double Soap Dish Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,140.00",
+    "description": "The Petro Industech Elite double soap dish organises two soap bars in separate trays. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Two separate slotted soap trays",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1209.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1209.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Double Soap Dish (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1209"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "2 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "2 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rod-18-elite-1211",
+    "title": "SS Towel Rod 18\" (Elite)",
+    "mtitle": "Towel Rod Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite towel rod (18\") in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rod Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Towel Rod",
+      "Stainless Steel Towel Rod Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,140.00",
+    "description": "The Petro Industech Elite towel rod provides a rail for hanging towels. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Horizontal rail for towel storage",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "18\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1211.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1211.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rod 18\" (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1211"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "18\""
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "6 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "6 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "42 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "42 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rod-24-elite-1212",
+    "title": "SS Towel Rod 24\" (Elite)",
+    "mtitle": "Towel Rod Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite towel rod (24\") in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rod Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Towel Rod",
+      "Stainless Steel Towel Rod Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,180.00",
+    "description": "The Petro Industech Elite towel rod provides a rail for hanging towels. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Horizontal rail for towel storage",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "24\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1212.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1212.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rod 24\" (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1212"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "24\""
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "6 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "6 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "36 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "36 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rack-with-hook-18-elite-1213",
+    "title": "SS Towel Rack With Hook 18\" (Elite)",
+    "mtitle": "Towel Rack With Hook Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite towel rack with hook (18\") in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rack With Hook Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Towel Rack With Hook",
+      "Stainless Steel Towel Rack With Hook Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹4,640.00",
+    "description": "The Petro Industech Elite towel rack with hook provides shelf space and additional hanging points for towels. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Multi-rail towel shelf with hooks",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "18\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1213.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1213.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rack With Hook 18\" (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1213"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "18\""
+      },
+      {
+        "label": "Width",
+        "value": "490 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "190 mm"
+      },
+      {
+        "label": "Height",
+        "value": "150 mm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "7 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "7 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rack-with-hook-24-elite-1214",
+    "title": "SS Towel Rack With Hook 24\" (Elite)",
+    "mtitle": "Towel Rack With Hook Elite Manufacturer | Petro",
+    "mdescription": "Explore the Petro Elite towel rack with hook (24\") in mirror chrome finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rack With Hook Manufacturer India",
+      "Elite Bathroom Accessories",
+      "Mirror Chrome Towel Rack With Hook",
+      "Stainless Steel Towel Rack With Hook Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹4,850.00",
+    "description": "The Petro Industech Elite towel rack with hook provides shelf space and additional hanging points for towels. Its mirror chrome finish and square wall mounting bracket with angular styling complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Multi-rail towel shelf with hooks",
+      "Stainless Steel construction",
+      "Mirror Chrome finish",
+      "Square wall mounting bracket with angular styling",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "24\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1214.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1214.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rack With Hook 24\" (Elite)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1214"
+      },
+      {
+        "label": "Series",
+        "value": "Elite"
+      },
+      {
+        "label": "Material",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Mirror Chrome"
+      },
+      {
+        "label": "Color",
+        "value": "Chrome"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "24\""
+      },
+      {
+        "label": "Width",
+        "value": "650 mm"
+      },
+      {
+        "label": "Depth",
+        "value": "190 mm"
+      },
+      {
+        "label": "Height",
+        "value": "150 mm"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "6 Pcs"
+      },
+      {
+        "label": "Qty Per Parcel",
+        "value": "6 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "category": "stainless-steel",
+    "slug": "ss-single-soap-dish-luxe-gold-1521",
+    "title": "SS Single Soap Dish (Luxe Gold)",
+    "mtitle": "Single Soap Dish Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold single soap dish in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Single Soap Dish Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Single Soap Dish",
+      "Stainless Steel Single Soap Dish Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,480.00",
+    "description": "The Petro Industech Luxe Gold single soap dish provides a dedicated place for a soap bar. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Slotted soap tray allows drainage",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1521.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1521.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Single Soap Dish (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1521"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "category": "stainless-steel",
+    "slug": "ss-double-soap-dish-luxe-gold-1522",
+    "title": "SS Double Soap Dish (Luxe Gold)",
+    "mtitle": "Double Soap Dish Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold double soap dish in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Double Soap Dish Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Double Soap Dish",
+      "Stainless Steel Double Soap Dish Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,740.00",
+    "description": "The Petro Industech Luxe Gold double soap dish organises two soap bars in separate trays. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Two separate slotted soap trays",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1522.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1522.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Double Soap Dish (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1522"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "160 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "category": "stainless-steel",
+    "slug": "ss-glass-tumbler-holder-luxe-gold-1523",
+    "title": "SS Glass Tumbler Holder (Luxe Gold)",
+    "mtitle": "Glass Tumbler Holder Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold glass tumbler holder in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Glass Tumbler Holder Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Glass Tumbler Holder",
+      "Stainless Steel Glass Tumbler Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,900.00",
+    "description": "The Petro Industech Luxe Gold glass tumbler holder holds a glass tumbler near the wash basin. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Glass tumbler supported by a wall bracket",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1523.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1523.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Glass Tumbler Holder (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1523"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "category": "stainless-steel",
+    "slug": "ss-glass-tumbler-soap-holder-luxe-gold-1524",
+    "title": "SS Glass Tumbler & Soap Holder (Luxe Gold)",
+    "mtitle": "Glass Tumbler & Soap Holder Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold glass tumbler & soap holder in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Glass Tumbler & Soap Holder Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Glass Tumbler & Soap Holder",
+      "Stainless Steel Glass Tumbler & Soap Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹3,160.00",
+    "description": "The Petro Industech Luxe Gold glass tumbler & soap holder combines a glass tumbler and soap tray in a single wall fitting. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Combined glass tumbler and soap tray",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1524.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1524.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Glass Tumbler & Soap Holder (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1524"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "160 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "category": "stainless-steel",
+    "slug": "ss-towel-ring-luxe-gold-1525",
+    "title": "SS Towel Ring (Luxe Gold)",
+    "mtitle": "Towel Ring Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold towel ring in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Ring Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Towel Ring",
+      "Stainless Steel Towel Ring Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,550.00",
+    "description": "The Petro Industech Luxe Gold towel ring keeps hand towels within reach. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Open-ended ring for easy towel access",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1525.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1525.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Ring (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1525"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rod-24-luxe-gold-1527",
+    "title": "SS Towel Rod 24\" (Luxe Gold)",
+    "mtitle": "Towel Rod Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold towel rod (24\") in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rod Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Towel Rod",
+      "Stainless Steel Towel Rod Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,910.00",
+    "description": "The Petro Industech Luxe Gold towel rod provides a rail for hanging towels. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Horizontal rail for towel storage",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "24\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1527.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1527.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rod 24\" (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1527"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "24\""
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "72 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rack-with-hook-24-luxe-gold-1529",
+    "title": "SS Towel Rack With Hook 24\" (Luxe Gold)",
+    "mtitle": "Towel Rack With Hook Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold towel rack with hook (24\") in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rack With Hook Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Towel Rack With Hook",
+      "Stainless Steel Towel Rack With Hook Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹8,840.00",
+    "description": "The Petro Industech Luxe Gold towel rack with hook provides shelf space and additional hanging points for towels. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Multi-rail towel shelf with hooks",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "24\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1529.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1529.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rack With Hook 24\" (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1529"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "24\""
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "42 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "category": "stainless-steel",
+    "slug": "ss-robe-hook-luxe-gold-1530",
+    "title": "SS Robe Hook (Luxe Gold)",
+    "mtitle": "Robe Hook Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold robe hook in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Robe Hook Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Robe Hook",
+      "Stainless Steel Robe Hook Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,010.00",
+    "description": "The Petro Industech Luxe Gold robe hook provides a dedicated hanging point for robes and towels. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Compact hook for hanging essentials",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1530.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1530.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Robe Hook (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1530"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "category": "stainless-steel",
+    "slug": "ss-glass-liquid-soap-dispenser-luxe-gold-1531",
+    "title": "SS Glass Liquid Soap Dispenser (Luxe Gold)",
+    "mtitle": "Glass Liquid Soap Dispenser Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold glass liquid soap dispenser in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Glass Liquid Soap Dispenser Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Glass Liquid Soap Dispenser",
+      "Stainless Steel Glass Liquid Soap Dispenser Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,360.00",
+    "description": "The Petro Industech Luxe Gold glass liquid soap dispenser keeps liquid soap accessible near the basin. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Glass container with pump dispenser",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1531.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1531.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Glass Liquid Soap Dispenser (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1531"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "160 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "category": "stainless-steel",
+    "slug": "ss-toilet-paper-holder-luxe-gold-1532",
+    "title": "SS Toilet Paper Holder (Luxe Gold)",
+    "mtitle": "Toilet Paper Holder Luxe Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Luxe Gold toilet paper holder in gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Toilet Paper Holder Manufacturer India",
+      "Luxe Gold Bathroom Accessories",
+      "Gold Toilet Paper Holder",
+      "Stainless Steel Toilet Paper Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,360.00",
+    "description": "The Petro Industech Luxe Gold toilet paper holder keeps a toilet roll within easy reach. Its gold finish and rounded gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Convenient toilet roll storage",
+      "SS 304 Stainless Steel construction",
+      "Gold finish",
+      "Rounded gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1532.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1532.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Toilet Paper Holder (Luxe Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1532"
+      },
+      {
+        "label": "Series",
+        "value": "Luxe Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "category": "stainless-steel",
+    "slug": "ss-single-soap-dish-riva-rose-gold-1541",
+    "title": "SS Single Soap Dish (Riva Rose Gold)",
+    "mtitle": "Single Soap Dish Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold single soap dish in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Single Soap Dish Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Single Soap Dish",
+      "Stainless Steel Single Soap Dish Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,480.00",
+    "description": "The Petro Industech Riva Rose Gold single soap dish provides a dedicated place for a soap bar. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Slotted soap tray allows drainage",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1541.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1541.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Single Soap Dish (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1541"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "category": "stainless-steel",
+    "slug": "ss-double-soap-dish-riva-rose-gold-1542",
+    "title": "SS Double Soap Dish (Riva Rose Gold)",
+    "mtitle": "Double Soap Dish Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold double soap dish in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Double Soap Dish Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Double Soap Dish",
+      "Stainless Steel Double Soap Dish Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,740.00",
+    "description": "The Petro Industech Riva Rose Gold double soap dish organises two soap bars in separate trays. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Two separate slotted soap trays",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1542.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1542.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Double Soap Dish (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1542"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "160 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "category": "stainless-steel",
+    "slug": "ss-glass-tumbler-holder-riva-rose-gold-1543",
+    "title": "SS Glass Tumbler Holder (Riva Rose Gold)",
+    "mtitle": "Glass Tumbler Holder Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold glass tumbler holder in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Glass Tumbler Holder Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Glass Tumbler Holder",
+      "Stainless Steel Glass Tumbler Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,900.00",
+    "description": "The Petro Industech Riva Rose Gold glass tumbler holder holds a glass tumbler near the wash basin. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Glass tumbler supported by a wall bracket",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1543.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1543.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Glass Tumbler Holder (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1543"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "category": "stainless-steel",
+    "slug": "ss-glass-tumbler-soap-holder-riva-rose-gold-1544",
+    "title": "SS Glass Tumbler & Soap Holder (Riva Rose Gold)",
+    "mtitle": "Glass Tumbler & Soap Holder Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold glass tumbler & soap holder in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Glass Tumbler & Soap Holder Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Glass Tumbler & Soap Holder",
+      "Stainless Steel Glass Tumbler & Soap Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹3,160.00",
+    "description": "The Petro Industech Riva Rose Gold glass tumbler & soap holder combines a glass tumbler and soap tray in a single wall fitting. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Combined glass tumbler and soap tray",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1544.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1544.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Glass Tumbler & Soap Holder (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1544"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "160 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "category": "stainless-steel",
+    "slug": "ss-towel-ring-riva-rose-gold-1545",
+    "title": "SS Towel Ring (Riva Rose Gold)",
+    "mtitle": "Towel Ring Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold towel ring in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Ring Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Towel Ring",
+      "Stainless Steel Towel Ring Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,550.00",
+    "description": "The Petro Industech Riva Rose Gold towel ring keeps hand towels within reach. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Open-ended ring for easy towel access",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1545.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1545.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Ring (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1545"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rod-24-riva-rose-gold-1547",
+    "title": "SS Towel Rod 24\" (Riva Rose Gold)",
+    "mtitle": "Towel Rod Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold towel rod (24\") in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rod Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Towel Rod",
+      "Stainless Steel Towel Rod Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,910.00",
+    "description": "The Petro Industech Riva Rose Gold towel rod provides a rail for hanging towels. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Horizontal rail for towel storage",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "24\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1547.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1547.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rod 24\" (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1547"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "24\""
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "72 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "category": "stainless-steel",
+    "slug": "ss-towel-rack-with-hook-24-riva-rose-gold-1549",
+    "title": "SS Towel Rack With Hook 24\" (Riva Rose Gold)",
+    "mtitle": "Towel Rack With Hook Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold towel rack with hook (24\") in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Towel Rack With Hook Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Towel Rack With Hook",
+      "Stainless Steel Towel Rack With Hook Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹8,840.00",
+    "description": "The Petro Industech Riva Rose Gold towel rack with hook provides shelf space and additional hanging points for towels. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Multi-rail towel shelf with hooks",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms",
+      "24\" nominal size"
+    ],
+    "main_image": "/images/stainless-steel-products/1549.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1549.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Towel Rack With Hook 24\" (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1549"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Size",
+        "value": "24\""
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "42 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "category": "stainless-steel",
+    "slug": "ss-robe-hook-riva-rose-gold-1550",
+    "title": "SS Robe Hook (Riva Rose Gold)",
+    "mtitle": "Robe Hook Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold robe hook in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Robe Hook Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Robe Hook",
+      "Stainless Steel Robe Hook Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹1,010.00",
+    "description": "The Petro Industech Riva Rose Gold robe hook provides a dedicated hanging point for robes and towels. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Compact hook for hanging essentials",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1550.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1550.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Robe Hook (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1550"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "category": "stainless-steel",
+    "slug": "ss-glass-liquid-soap-dispenser-riva-rose-gold-1551",
+    "title": "SS Glass Liquid Soap Dispenser (Riva Rose Gold)",
+    "mtitle": "Glass Liquid Soap Dispenser Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold glass liquid soap dispenser in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Glass Liquid Soap Dispenser Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Glass Liquid Soap Dispenser",
+      "Stainless Steel Glass Liquid Soap Dispenser Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,360.00",
+    "description": "The Petro Industech Riva Rose Gold glass liquid soap dispenser keeps liquid soap accessible near the basin. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Glass container with pump dispenser",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1551.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1551.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Glass Liquid Soap Dispenser (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1551"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "160 Pcs"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "category": "stainless-steel",
+    "slug": "ss-toilet-paper-holder-riva-rose-gold-1552",
+    "title": "SS Toilet Paper Holder (Riva Rose Gold)",
+    "mtitle": "Toilet Paper Holder Riva Rose Gold Manufacturer | Petro",
+    "mdescription": "Explore the Petro Riva Rose Gold toilet paper holder in rose gold finish for dealers, distributors and bathroom projects in India.",
+    "keyword": [
+      "Toilet Paper Holder Manufacturer India",
+      "Riva Rose Gold Bathroom Accessories",
+      "Rose Gold Toilet Paper Holder",
+      "Stainless Steel Toilet Paper Holder Supplier",
+      "Petro Industech"
+    ],
+    "newPrice": "₹2,360.00",
+    "description": "The Petro Industech Riva Rose Gold toilet paper holder keeps a toilet roll within easy reach. Its rose gold finish and square rose gold-finish mounting plate complement modern bathroom interiors. Designed for wall-mounted use in homes, hotels and commercial spaces, this product is available for dealer, distributor and bulk project enquiries.",
+    "features": [
+      "Convenient toilet roll storage",
+      "SS 304 Stainless Steel construction",
+      "Rose Gold finish",
+      "Square rose gold-finish mounting plate",
+      "Wall-mounted design helps keep surfaces organised",
+      "Suitable for residential and commercial bathrooms"
+    ],
+    "main_image": "/images/stainless-steel-products/1552.webp",
+    "colors": [
+      ""
+    ],
+    "images": {
+      "": [
+        "/images/stainless-steel-products/1552.webp"
+      ]
+    },
+    "table": [
+      {
+        "label": "Product Name",
+        "value": "SS Toilet Paper Holder (Riva Rose Gold)"
+      },
+      {
+        "label": "Item Code",
+        "value": "SS-1552"
+      },
+      {
+        "label": "Series",
+        "value": "Riva Rose Gold"
+      },
+      {
+        "label": "Material",
+        "value": "SS 304 Stainless Steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Color",
+        "value": "Rose Gold"
+      },
+      {
+        "label": "Usage Type",
+        "value": "Wall Mount"
+      },
+      {
+        "label": "Main Unit",
+        "value": "Pcs"
+      },
+      {
+        "label": "Alternate Unit",
+        "value": "Pkt"
+      },
+      {
+        "label": "Conversion",
+        "value": "1 Pcs/Pkt"
+      },
+      {
+        "label": "Qty Per Box",
+        "value": "1 Pcs"
+      },
+      {
+        "label": "Qty Per Carton",
+        "value": "68 Pcs"
+      }
+    ]
   }
 
 ];

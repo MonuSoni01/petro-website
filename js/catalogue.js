@@ -6,6 +6,35 @@ import { products, LABELS, safe, plain, codeOf, priceOf, imageOf, card, startEnq
 const $ = id => document.getElementById(id);
 const ONLY = document.querySelector("main.pc").dataset.only || "";      // page of one category
 const PER_PAGE = 16;
+
+// Premium collections are virtual filters, not new database categories.
+const COLLECTIONS = {
+  "luxe-gold": { label: "Luxe Gold", codes: [1521,1522,1523,1524,1525,1527,1529,1530,1531,1532] },
+  "riva-rose-gold": { label: "Riva Rose Gold", codes: [1541,1542,1543,1544,1545,1547,1549,1550,1551,1552] }
+};
+const itemNumber = p => Number(plain(codeOf(p)).replace(/^SS[\s-]*/i, ""));
+const inCollection = (p, key) => p.category === "stainless-steel" && !!COLLECTIONS[key]?.codes.includes(itemNumber(p));
+const categoryLabel = key => COLLECTIONS[key]?.label || LABELS[key] || key;
+const validCategory = key => Object.hasOwn(LABELS, key) || Object.hasOwn(COLLECTIONS, key);
+const recentCodes = new Set([
+  ...COLLECTIONS["luxe-gold"].codes, ...COLLECTIONS["riva-rose-gold"].codes,
+  1160,1161,1162,1163,1164,1165,1201,1202,1203,1205,1207,1208,1209,1211,1212,1213,1214
+]);
+// Alternate finishes and product types so each desktop row showcases both collections.
+const premiumOrder = [
+  1521,1543,1529,1551,
+  1523,1541,1531,1549,
+  1522,1545,1527,1552,
+  1525,1542,1530,1547,
+  1532,1544,1524,1550
+];
+const premiumRank = new Map(premiumOrder.map((code, index) => [code, index]));
+const featuredRank = p => {
+  const code = itemNumber(p);
+  if (p.category === "stainless-steel" && premiumRank.has(code)) return premiumRank.get(code);
+  if (p.category === "stainless-steel" && recentCodes.has(code)) return premiumOrder.length;
+  return premiumOrder.length + 1;
+};
 const POPULAR = ["Toilet Paper Holder", "Soap Dispenser", "Towel Rack", "SS-1251", "Glass Shelf", "Wall Plug"];
 
 /* Product types, worked out from the product name. First match wins. */
@@ -30,19 +59,20 @@ const items = products.filter(p => !ONLY || p.category === ONLY).map((p, i) => {
 const url = new URLSearchParams(location.search);
 const state = {
   q: url.get("q") || "",
-  cat: !ONLY && LABELS[url.get("category")] ? url.get("category") : "all",
+  cat: !ONLY && validCategory(url.get("category")) ? url.get("category") : "all",
   type: url.get("type") || "all",
   sort: "featured", limit: PER_PAGE, view: "grid", two: false
 };
 
 function found(x, skipType) {
-  if (state.cat !== "all" && x.p.category !== state.cat) return false;
+  if (state.cat !== "all" && (COLLECTIONS[state.cat] ? !inCollection(x.p, state.cat) : x.p.category !== state.cat)) return false;
   if (!skipType && state.type !== "all" && x.type !== state.type) return false;
   const q = norm(state.q);
   if (!q) return true;
   return x.tight.includes(q.replace(/ /g, "")) || q.split(" ").every(w => x.text.includes(w));
 }
 const SORT = {
+  featured: (a, b) => featuredRank(a.p) - featuredRank(b.p) || a.i - b.i,
   name: (a, b) => plain(a.p.title).localeCompare(plain(b.p.title)),
   priceLow: (a, b) => priceOf(a.p) - priceOf(b.p),
   priceHigh: (a, b) => priceOf(b.p) - priceOf(a.p),
@@ -50,6 +80,7 @@ const SORT = {
 };
 
 function render(keepLimit) {
+  clearSearch.hidden = !$("pcQuery").value;
   if (!keepLimit) state.limit = PER_PAGE;
   const pool = items.filter(x => found(x, true));
   const types = [...pool.reduce((m, x) => m.set(x.type, (m.get(x.type) || 0) + 1), new Map())].sort((a, b) => ONLY === "hardware" ? parseInt(a[0]) - parseInt(b[0]) : b[1] - a[1]);
@@ -73,7 +104,7 @@ function render(keepLimit) {
   $("pcTwo").setAttribute("aria-pressed", state.two);
 
   /* What is selected right now, each with a cross, and one button to clear all */
-  const on = [state.cat !== "all" && ["cat", LABELS[state.cat]], state.type !== "all" && ["type", state.type], state.q.trim() && ["q", "“" + state.q.trim() + "”"], state.sort !== "featured" && ["sort", $("pcSort").selectedOptions[0].textContent]].filter(Boolean);
+  const on = [state.cat !== "all" && ["cat", categoryLabel(state.cat)], state.type !== "all" && ["type", state.type], state.q.trim() && ["q", "“" + state.q.trim() + "”"], state.sort !== "featured" && ["sort", $("pcSort").selectedOptions[0].textContent]].filter(Boolean);
   $("pcOn").hidden = !on.length;
   $("pcOn").innerHTML = on.map(([k, t]) => `<button type="button" data-off="${k}" aria-label="Remove ${safe(t)}">${safe(t)} <i class="fa-solid fa-xmark"></i></button>`).join("") + '<button type="button" class="pc-reset" data-off="all"><i class="fa-solid fa-rotate-left"></i> Reset</button>';
   $("pcGrid").setAttribute("aria-pressed", state.view === "grid");
@@ -86,7 +117,7 @@ function render(keepLimit) {
   history.replaceState(null, "", location.pathname + (u.size ? "?" + u : ""));
 }
 function off(k) {
-  if (k === "q" || k === "all") state.q = $("pcQuery").value = "";
+  if (k === "q" || k === "all") { clearTimeout(wait); state.q = $("pcQuery").value = ""; }
   if (k === "cat" || k === "all") state.cat = "all";
   if (k === "type" || k === "cat" || k === "all") state.type = "all";
   if (k === "sort" || k === "all") state.sort = $("pcSort").value = "featured";
@@ -96,9 +127,21 @@ const toResults = () => $("pcBar").scrollIntoView({ behavior: "smooth", block: "
 
 /* ---------- Category tiles ---------- */
 const first = list => imageOf(list.find(p => p.main_image) || {});
+const premiumTiles = Object.entries(COLLECTIONS).map(([key, collection]) => {
+  const list = products.filter(p => inCollection(p, key));
+  return [key, collection.label, list.length, first(list)];
+}).filter(tile => tile[2] > 0);
 const tiles = ONLY
   ? [...items.reduce((m, x) => m.set(x.type, [...(m.get(x.type) || []), x.p]), new Map())].sort((a, b) => ONLY === "hardware" ? parseInt(a[0]) - parseInt(b[0]) : b[1].length - a[1].length).map(([t, l]) => [t, t, l.length, first(l)])
-  : [["all", "All Products", products.length, first(products)], ...Object.keys(LABELS).map(k => { const l = products.filter(p => p.category === k); return [k, LABELS[k], l.length, first(l.slice(1))]; })];
+  : [["all", "All Products", products.length, first(products)], ...premiumTiles,
+    ...Object.keys(LABELS).map(k => { const l = products.filter(p => p.category === k); return [k, LABELS[k], l.length, first(l.slice(1))]; })];
+// Six cards fit neatly in two rows on desktop; retain the original mobile CSS.
+if (!ONLY && premiumTiles.length === 2) {
+  $("pcTiles").classList.add("pc-tiles--premium");
+  const style = document.createElement("style");
+  style.textContent = "@media (min-width:1200px){.pc-top .pc-tiles--premium{grid-template-columns:repeat(3,minmax(0,1fr))}}";
+  document.head.appendChild(style);
+}
 $("pcTiles").innerHTML = tiles.map(([k, t, n, img]) => `<button type="button" data-tile="${safe(k)}"><img src="${safe(img)}" alt=""><span><b>${safe(t)}</b>${n} product${n > 1 ? "s" : ""}</span></button>`).join("");
 $("pcTiles").addEventListener("click", e => {
   const b = e.target.closest("[data-tile]");
@@ -109,13 +152,45 @@ $("pcTiles").addEventListener("click", e => {
 });
 
 /* ---------- Search ---------- */
-$("pcQuery").value = state.q;
+const queryInput = $("pcQuery");
+const searchForm = $("pcSearch");
+queryInput.value = state.q;
 let wait;
-$("pcQuery").addEventListener("input", e => { clearTimeout(wait); wait = setTimeout(() => { state.q = e.target.value; state.type = "all"; render(); }, 150); });
+const clearSearch = document.createElement("button");
+clearSearch.type = "button";
+clearSearch.id = "pcClearSearch";
+clearSearch.className = "pc-search-clear";
+clearSearch.setAttribute("aria-label", "Clear search");
+clearSearch.title = "Clear search";
+clearSearch.innerHTML = '<i class="fa-solid fa-xmark" aria-hidden="true"></i>';
+clearSearch.hidden = !queryInput.value;
+searchForm.insertBefore(clearSearch, searchForm.querySelector('button[type="submit"]'));
+clearSearch.addEventListener("click", () => { off("q"); queryInput.focus(); });
+queryInput.addEventListener("input", e => {
+  clearSearch.hidden = !e.target.value;
+  clearTimeout(wait);
+  wait = setTimeout(() => { state.q = e.target.value; state.type = "all"; render(); }, 150);
+});
+// Scoped styles: do not overwrite the site's existing products.css or compact layout.
+const detailStyle = document.createElement("style");
+detailStyle.textContent = `
+.pc-search #pcQuery::-webkit-search-cancel-button { display:none; }
+.pc-search .pc-search-clear { flex:0 0 36px; width:36px; height:36px; border:0; border-radius:50%; background:#eef4f4; color:var(--ph-teal,#108082); display:inline-flex; align-items:center; justify-content:center; cursor:pointer; padding:0; font-size:17px; }
+.pc-search .pc-search-clear[hidden] { display:none; }
+.pc-search .pc-search-clear:hover { background:#dcecec; }
+.pc-search .pc-search-clear:focus-visible { outline:2px solid var(--ph-teal,#108082); outline-offset:2px; }
+.pc .ph-prod__meta { display:flex; align-items:center; justify-content:space-between; gap:4px 8px; flex-wrap:wrap; margin-bottom:6px; }
+.pc .ph-prod__meta .ph-prod__code { font-size:12px; margin:0; }
+.pc .ph-prod__meta .ph-prod__rate { font-size:12px; margin:0 0 0 auto; white-space:nowrap; }
+.pc .ph-prod__meta .ph-prod__rate i { margin-right:2px; }
+@media (max-width:767.98px) { .pc-search .pc-search-clear { flex-basis:30px; width:30px; height:30px; font-size:15px; } .pc .ph-prod__meta .ph-prod__code,.pc .ph-prod__meta .ph-prod__rate { font-size:11px; } }
+`;
+document.head.appendChild(detailStyle);
 $("pcSearch").addEventListener("submit", e => { e.preventDefault(); clearTimeout(wait); state.q = $("pcQuery").value; render(); toResults(); });
 if ($("pcPopular")) $("pcPopular").innerHTML = "<span>Popular:</span>" + POPULAR.map(t => `<button type="button">${t}</button>`).join("");
 $("pcPopular")?.addEventListener("click", e => {
   if (e.target.tagName !== "BUTTON") return;
+  clearTimeout(wait);
   state.q = $("pcQuery").value = e.target.textContent;
   state.cat = state.type = "all";
   render(); toResults();

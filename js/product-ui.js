@@ -35,13 +35,15 @@ export function card(p, i = 0, opts = {}) {
   const media = p.main_image
     ? `<img src="${safe(p.main_image)}" alt="${safe(plain(p.title))}" loading="lazy">`
     : p.main_video ? `<video src="${safe(p.main_video)}" autoplay muted loop playsinline></video>` : `<img src="${safe(imageOf(p))}" alt="${safe(plain(p.title))}" loading="lazy">`;
+  const codeMarkup = code && code.length < 24 ? `<span class="ph-prod__code">${safe(code)}</span>` : "";
+  const ratingMarkup = stars ? `<span class="ph-prod__rate"><i class="fa-solid fa-star" aria-hidden="true"></i><b>${stars.toFixed(1)}</b> (${safe(p.ratingReviews)} reviews)</span>` : "";
   return `
 <article class="ph-prod" style="animation-delay:${Math.min(i, 11) * 45}ms">
   <a class="ph-prod__pic" href="${url}" tabindex="-1" aria-hidden="true">${media}<span class="ph-prod__cat">${labelOf(p)}</span></a>
   <div class="ph-prod__body">
-    ${opts.code && code && code.length < 24 ? `<span class="ph-prod__code">${safe(code)}</span>` : ""}
+    ${opts.code && (codeMarkup || ratingMarkup) ? `<div class="ph-prod__meta">${codeMarkup}${ratingMarkup}</div>` : ""}
     <h3><a href="${url}">${safe(plain(p.title))}</a></h3>
-    ${stars ? `<span class="ph-prod__rate"><i class="fa-solid fa-star" aria-hidden="true"></i><b>${stars.toFixed(1)}</b> (${safe(p.ratingReviews)} reviews)</span>` : ""}
+    ${!opts.code ? ratingMarkup : ""}
     <div class="ph-prod__foot">
       <span class="ph-prod__price"><small>MRP</small>${priceText(p)}</span>
       <a class="ph-prod__go" href="${url}" tabindex="-1" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></a>
@@ -74,11 +76,13 @@ function save() {
 export function add(slug, qty = "") {
   const old = list.find(x => x.s === slug);
   if (old) { if (qty) old.q = qty; } else list.push({ s: slug, q: qty });
+  trayCollapsed = false;
   save();
 }
 export function remove(slug) { list = list.filter(x => x.s !== slug); save(); }
 
 let tray, dialog;
+let trayCollapsed = false;
 function paint() {
   document.querySelectorAll("[data-add]").forEach(b => {
     const on = has(b.dataset.add);
@@ -88,8 +92,12 @@ function paint() {
   });
   if (!tray) return;
   tray.hidden = !list.length;
+  if (!list.length) trayCollapsed = false;
+  tray.classList.toggle("pl-tray--collapsed", trayCollapsed);
   document.body.classList.toggle("has-tray", !!list.length);
   tray.querySelector("b").textContent = list.length + (list.length === 1 ? " product" : " products");
+  tray.querySelector("[data-expand-tray]").setAttribute("aria-label", "Expand enquiry list, " + list.length + " products");
+  tray.querySelector("[data-tray-count]").textContent = String(list.length);
   const box = dialog.querySelector(".pl-items");
   box.innerHTML = list.map(x => {
     const p = bySlug(x.s);
@@ -104,7 +112,29 @@ export function startEnquiryList(send = sendEnquiry) {
   tray = document.createElement("div");
   tray.className = "pl-tray";
   tray.hidden = true;
-  tray.innerHTML = `<span><b></b> in your enquiry list</span><button type="button" class="ph-btn ph-btn--gold">View &amp; Send</button>`;
+  tray.innerHTML = `<span class="pl-tray-summary"><b></b> in your enquiry list</span>
+    <button type="button" class="ph-btn ph-btn--gold" data-view-tray>View &amp; Send</button>
+    <button type="button" class="pl-tray-close" data-collapse-tray aria-label="Minimize enquiry list" title="Minimize enquiry list"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <button type="button" class="pl-tray-mini" data-expand-tray aria-label="Expand enquiry list"><i class="fa-solid fa-list-check" aria-hidden="true"></i> Enquiry <span data-tray-count></span></button>`;
+  const trayStyle = document.createElement("style");
+  trayStyle.textContent = `
+.pl-tray .pl-tray-close { flex:0 0 34px; width:34px; height:34px; padding:0; border:1px solid rgba(255,255,255,.45); color:#fff; background:rgba(255,255,255,.1); border-radius:50%; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:16px; }
+.pl-tray .pl-tray-close:hover { background:rgba(255,255,255,.25); }
+.pl-tray .pl-tray-mini { display:none; align-items:center; gap:8px; padding:9px 12px; color:#fff; background:transparent; border:0; cursor:pointer; font-weight:600; border-radius:30px; }
+.pl-tray-mini [data-tray-count] { background:var(--ph-gold,#ffd324); color:#173c3d; border-radius:20px; padding:2px 8px; }
+.pl-tray.pl-tray--collapsed { padding:4px 6px; gap:0; }
+.pl-tray.pl-tray--collapsed .pl-tray-summary, .pl-tray.pl-tray--collapsed [data-view-tray], .pl-tray.pl-tray--collapsed [data-collapse-tray] { display:none; }
+.pl-tray.pl-tray--collapsed [data-expand-tray] { display:inline-flex; }
+.pl-tray button:focus-visible { outline:2px solid #ffd324; outline-offset:2px; }
+@media (max-width:991.98px) {
+ .pl-tray { gap:8px; padding-left:12px; }
+ .pl-tray-summary { min-width:0; white-space:normal; font-size:13px; line-height:1.2; }
+ .pl-tray [data-view-tray] { flex:none; padding-left:12px; padding-right:12px; font-size:13px; }
+ .pl-tray .pl-tray-close { width:32px; height:32px; flex-basis:32px; }
+ .pl-tray.pl-tray--collapsed { left:50%; right:auto; transform:translateX(-50%); }
+}
+`;
+  document.head.appendChild(trayStyle);
   dialog = document.createElement("dialog");
   dialog.className = "pl-dialog";
   dialog.setAttribute("aria-labelledby", "plTitle");
@@ -113,7 +143,13 @@ export function startEnquiryList(send = sendEnquiry) {
     <button type="button" class="ph-btn ph-btn--gold" data-send>Continue <i class="fa-solid fa-arrow-right"></i></button>`;
   document.body.append(tray, dialog);
 
-  tray.querySelector("button").addEventListener("click", () => dialog.showModal());
+  tray.querySelector("[data-view-tray]").addEventListener("click", () => dialog.showModal());
+  tray.querySelector("[data-collapse-tray]").addEventListener("click", () => {
+    trayCollapsed = true; paint(); tray.querySelector("[data-expand-tray]").focus();
+  });
+  tray.querySelector("[data-expand-tray]").addEventListener("click", () => {
+    trayCollapsed = false; paint(); tray.querySelector("[data-view-tray]").focus();
+  });
   dialog.addEventListener("click", e => {
     if (e.target === dialog || e.target.closest("[data-shut]")) dialog.close();
     const r = e.target.closest("[data-remove]");
